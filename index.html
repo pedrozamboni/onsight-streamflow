@@ -1,47 +1,54 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="pt-BR">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Onsight AI · Streamflow</title>
-<meta name="description" content="Onsight AI Streamflow: catchment delineation, hydro-meteorological data and AI streamflow forecasts for any river outlet, plus camera-based river gauging.">
+<meta name="description" content="Onsight AI Streamflow: delimitação de bacias, dados hidrometeorológicos e previsões de vazão com IA para qualquer ponto de um rio, além de monitoramento fluvial por câmera.">
 <meta property="og:title" content="Onsight AI · Streamflow">
-<meta property="og:description" content="From any river outlet to catchment, data and AI streamflow forecasts.">
+<meta property="og:description" content="De qualquer ponto de um rio à bacia, aos dados e a previsões de vazão com IA.">
 <meta property="og:image" content="assets/forecast-7d.jpg">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="alternate" hreflang="pt-BR" href="?lang=pt">
+<link rel="alternate" hreflang="en" href="?lang=en">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="style.css">
+<script src="i18n.js" defer></script>
 </head>
 <body>
 
 <header class="nav">
   <a class="brand" href="#top"><span class="mark logo-mask" aria-hidden="true"></span><span class="word">Onsight AI</span><span class="prod">Streamflow</span></a>
   <nav>
-    <a href="#platform">Platform</a>
-    <a href="#forecasts">Forecasts</a>
-    <a href="#camera">Camera gauge</a>
-    <a class="btn btn-sm" href="#contact">Contact</a>
+    <a href="#platform" data-i18n="nav_platform">Plataforma</a>
+    <a href="#forecasts" data-i18n="nav_forecasts">Previsões</a>
+    <a href="#camera" data-i18n="nav_camera">Câmera</a>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn btn-sm" href="#contact" data-i18n="nav_contact">Contato</a>
   </nav>
 </header>
 
 <section class="hero" id="top">
   <div class="hero-inner">
     <div class="hero-text">
-      <span class="eyebrow">Version 1 · now in development</span>
-      <h1>From any river outlet to <span>forecasts you can act on</span></h1>
-      <p>Pick a point on a river. Streamflow delineates the catchment, assembles its rainfall, temperature and evaporation history, and runs AI forecasts for the days, months and decades ahead.</p>
+      <span class="eyebrow" data-i18n="hero_eyebrow">Versão 1 · em desenvolvimento</span>
+      <h1 data-i18n="hero_title">De qualquer ponto de um rio a <span>previsões para tomar decisões</span></h1>
+      <p data-i18n="hero_text">Escolha um ponto em um rio. O Streamflow delimita a bacia, reúne o histórico de chuva, temperatura e evapotranspiração e gera previsões com IA para os próximos dias, meses e décadas.</p>
       <div class="cta">
-        <a class="btn btn-light" href="#contact">Get in touch</a>
-        <a class="btn btn-ghost" href="#demo">Watch the demo</a>
+        <a class="btn btn-light" href="#contact" data-i18n="cta_contact">Fale conosco</a>
+        <a class="btn btn-ghost" href="#demo" data-i18n="cta_demo">Assista à demonstração</a>
       </div>
     </div>
     <figure class="hero-shot" id="demo">
       <video controls playsinline preload="none" poster="assets/map.jpg">
         <source src="assets/demo.mp4" type="video/mp4">
       </video>
-      <figcaption>Product walkthrough: sign in, explore gauges, delineate a new site and run the demo forecasts.</figcaption>
+      <figcaption data-i18n="hero_caption">Demonstração do produto: login, exploração das estações, delimitação de um novo ponto e execução das previsões de demonstração.</figcaption>
     </figure>
   </div>
   <svg class="waves" viewBox="0 0 800 200" preserveAspectRatio="none" aria-hidden="true">
@@ -51,96 +58,96 @@
 </section>
 
 <section class="stats" aria-label="Key figures">
-  <div><b>1,025</b><span>benchmark gauges with published catchments</span></div>
-  <div><b>4</b><span>forecast horizons, from 7 days to 2100</span></div>
-  <div><b>1 click</b><span>to delineate a new catchment from any outlet</span></div>
-  <div><b>Daily</b><span>data updates, with hourly support on the way</span></div>
+  <div><b>1.025</b><span data-i18n="stat1">estações de referência com bacias publicadas</span></div>
+  <div><b>4</b><span data-i18n="stat2">horizontes de previsão, de 7 dias até 2100</span></div>
+  <div><b data-i18n="stat3_b">1 clique</b><span data-i18n="stat3">para delimitar uma nova bacia a partir de qualquer ponto</span></div>
+  <div><b data-i18n="stat4_b">Diário</b><span data-i18n="stat4">atualização dos dados, com suporte horário em breve</span></div>
 </section>
 
 <section class="block" id="platform">
   <div class="block-head">
-    <span class="eyebrow dark">The platform</span>
-    <h2>Everything about a river, in one place</h2>
+    <span class="eyebrow dark" data-i18n="plat_eyebrow">A plataforma</span>
+    <h2 data-i18n="plat_title">Tudo sobre um rio, em um só lugar</h2>
   </div>
 
   <div class="feature">
     <div class="feature-text">
-      <h3>Explore benchmark catchments</h3>
-      <p>Browse more than a thousand gauged river basins from the CAMELS-BR and CABra benchmark datasets. Each one opens with its boundary, its climate and streamflow series, and its catchment attributes, ready to compare with our own data archive.</p>
+      <h3 data-i18n="f1_title">Explore bacias de referência</h3>
+      <p data-i18n="f1_text">Navegue por mais de mil bacias monitoradas dos conjuntos de referência CAMELS-BR e CABra. Cada uma abre com seu contorno, suas séries de clima e vazão e seus atributos, prontas para comparar com o nosso próprio arquivo de dados.</p>
     </div>
-    <img src="assets/map.jpg" alt="Map of benchmark gauges with the gauge list" loading="lazy">
+    <img src="assets/map.jpg" alt="Mapa das estações de referência com a lista de estações" data-i18n-alt="f1_alt" loading="lazy">
   </div>
 
   <div class="feature rev">
     <div class="feature-text">
-      <h3>Delineate any outlet</h3>
-      <p>Click the map or type coordinates. Streamflow traces the catchment upstream on global hydrography, snaps to the river network and extracts precipitation, temperature and evapotranspiration averaged over the basin, kept up to date every day.</p>
+      <h3 data-i18n="f2_title">Delimite qualquer ponto</h3>
+      <p data-i18n="f2_text">Clique no mapa ou digite as coordenadas. O Streamflow traça a bacia a montante com hidrografia global, ajusta o ponto à rede de drenagem e extrai precipitação, temperatura e evapotranspiração médias da bacia, atualizadas todos os dias.</p>
     </div>
-    <img src="assets/delineate.jpg" alt="A newly delineated catchment with its climate series" loading="lazy">
+    <img src="assets/delineate.jpg" alt="Uma bacia recém-delimitada com suas séries climáticas" data-i18n-alt="f2_alt" loading="lazy">
   </div>
 </section>
 
 <section class="block alt" id="forecasts">
   <div class="block-head">
-    <span class="eyebrow dark">Forecasts</span>
-    <h2>AI streamflow forecasts with honest uncertainty</h2>
-    <p>Our LSTM models are trained across hundreds of catchments, so they can forecast rivers that have never been gauged. Every forecast comes with its uncertainty band.</p>
+    <span class="eyebrow dark" data-i18n="fc_eyebrow">Previsões</span>
+    <h2 data-i18n="fc_title">Previsões de vazão com IA e incerteza transparente</h2>
+    <p data-i18n="fc_text">Nossos modelos LSTM são treinados em centenas de bacias, por isso conseguem prever rios que nunca foram monitorados. Cada previsão vem com sua faixa de incerteza.</p>
   </div>
   <div class="horizons">
-    <div><b>7 days</b><span>Short-range daily flows with 90 % and 95 % bands</span></div>
-    <div><b>3 months</b><span>Sub-seasonal daily outlook</span></div>
-    <div><b>6 months</b><span>Seasonal monthly means against climatology</span></div>
-    <div><b>To 2100</b><span>Climate projections as annual means and long-term trends</span></div>
+    <div><b data-i18n="h1_b">7 dias</b><span data-i18n="h1">Vazões diárias de curto prazo com faixas de 90 % e 95 %</span></div>
+    <div><b data-i18n="h2_b">3 meses</b><span data-i18n="h2">Perspectiva subsazonal diária</span></div>
+    <div><b data-i18n="h3_b">6 meses</b><span data-i18n="h3">Médias mensais sazonais comparadas à climatologia</span></div>
+    <div><b data-i18n="h4_b">Até 2100</b><span data-i18n="h4">Projeções climáticas em médias anuais e tendências de longo prazo</span></div>
   </div>
   <div class="shots">
-    <figure><img src="assets/forecast-7d.jpg" alt="7-day forecast with uncertainty bands" loading="lazy"><figcaption>Short-range forecast</figcaption></figure>
-    <figure><img src="assets/projection-2100.jpg" alt="Streamflow projection to 2100" loading="lazy"><figcaption>Climate projection</figcaption></figure>
+    <figure><img src="assets/forecast-7d.jpg" alt="Previsão de 7 dias com faixas de incerteza" data-i18n-alt="s1_alt" loading="lazy"><figcaption data-i18n="s1">Previsão de curto prazo</figcaption></figure>
+    <figure><img src="assets/projection-2100.jpg" alt="Projeção de vazão até 2100" data-i18n-alt="s2_alt" loading="lazy"><figcaption data-i18n="s2">Projeção climática</figcaption></figure>
   </div>
-  <p class="note">The forecasts shown are illustrative outputs from demonstration models. Our team is integrating the trained LSTM models into the platform now.</p>
+  <p class="note" data-i18n="fc_note">As previsões mostradas são resultados ilustrativos de modelos de demonstração. Nossa equipe está integrando agora os modelos LSTM treinados à plataforma.</p>
 </section>
 
 <section class="block" id="camera">
   <div class="feature">
     <div class="feature-text">
-      <span class="eyebrow dark">Coming soon</span>
-      <h3>Stereo-camera river gauge</h3>
-      <p>We are building a stereo camera that measures river level and discharge from images, without sensors in the water. Its readings and photos will appear next to each catchment in the platform, giving the forecasts live observations to learn from.</p>
+      <span class="eyebrow dark" data-i18n="cam_eyebrow">Em breve</span>
+      <h3 data-i18n="cam_title">Câmera estéreo para monitoramento de rios</h3>
+      <p data-i18n="cam_text">Estamos desenvolvendo uma câmera estéreo que mede o nível e a vazão do rio a partir de imagens, sem sensores dentro da água. As leituras e fotos vão aparecer ao lado de cada bacia na plataforma, trazendo observações em tempo real para as previsões.</p>
     </div>
     <div class="camera-card" aria-hidden="true">
       <div class="cam-icon"></div>
       <div class="cam-lines"><span></span><span></span><span></span></div>
-      <p>Level · Discharge · Images</p>
+      <p data-i18n="cam_card">Nível · Vazão · Imagens</p>
     </div>
   </div>
 </section>
 
 <section class="block alt" id="roadmap">
   <div class="block-head">
-    <span class="eyebrow dark">Roadmap</span>
-    <h2>What comes next</h2>
+    <span class="eyebrow dark" data-i18n="rm_eyebrow">Próximos passos</span>
+    <h2 data-i18n="rm_title">O que vem a seguir</h2>
   </div>
   <ol class="roadmap">
-    <li><b>Trained LSTM models</b><span>Replacing the demo models with our trained forecasting models.</span></li>
-    <li><b>Camera gauge integration</b><span>Live river level and discharge from the stereo camera.</span></li>
-    <li><b>Germany, hourly and daily</b><span>Extending coverage beyond South America, with hourly data.</span></li>
+    <li><b data-i18n="rm1_b">Modelos LSTM treinados</b><span data-i18n="rm1">Substituição dos modelos de demonstração pelos nossos modelos de previsão treinados.</span></li>
+    <li><b data-i18n="rm2_b">Integração da câmera</b><span data-i18n="rm2">Nível e vazão do rio em tempo real a partir da câmera estéreo.</span></li>
+    <li><b data-i18n="rm3_b">Alemanha, horário e diário</b><span data-i18n="rm3">Ampliação da cobertura para além da América do Sul, com dados horários.</span></li>
   </ol>
 </section>
 
 <section class="contact" id="contact">
   <div class="contact-inner">
     <span class="mark-lg logo-mask" aria-hidden="true"></span>
-    <h2>Talk to us</h2>
-    <p>Interested in forecasts for your river, a pilot with the camera gauge, or working together? We'd like to hear from you.</p>
+    <h2 data-i18n="ct_title">Fale com a gente</h2>
+    <p data-i18n="ct_text">Quer previsões para o seu rio, um piloto com a câmera ou trabalhar em conjunto? Vamos conversar.</p>
     <div class="cta">
-      <a class="btn btn-light" id="email-link" href="mailto:mail.pedrozamboni@gmail.com">mail.pedrozamboni@gmail.com</a>
-      <a class="btn btn-ghost" href="https://www.linkedin.com/company/onsightai/" target="_blank" rel="noopener">Follow us on LinkedIn</a>
+      <a class="btn btn-light" href="mailto:mail.pedrozamboni@gmail.com">mail.pedrozamboni@gmail.com</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/company/onsightai/" target="_blank" rel="noopener" data-i18n="ct_linkedin">Siga-nos no LinkedIn</a>
     </div>
   </div>
 </section>
 
 <footer class="foot">
   <span>© 2026 Onsight AI</span>
-  <span>Benchmark data: CAMELS-BR and CABra. Map data: Esri, HERE, Garmin, © OpenStreetMap contributors.</span>
+  <span data-i18n="foot">Dados de referência: CAMELS-BR e CABra. Dados do mapa: Esri, HERE, Garmin, © colaboradores do OpenStreetMap.</span>
 </footer>
 
 </body>

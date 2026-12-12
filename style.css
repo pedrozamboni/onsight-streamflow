@@ -118,3 +118,11 @@ a { color: inherit; }
   .block { padding: 64px 6vw; }
 }
 @media (max-width: 520px) { .horizons, .roadmap { grid-template-columns: 1fr; } }
+
+/* language switch */
+.lang { display: inline-flex; border: 1px solid var(--line); border-radius: 8px; overflow: hidden; }
+.lang button { border: 0; background: #fff; color: var(--ink-2); font: 600 12px Inter, sans-serif; padding: 6px 10px; cursor: pointer; letter-spacing: .04em; }
+.lang button + button { border-left: 1px solid var(--line); }
+.lang button[aria-pressed="true"] { background: linear-gradient(90deg, var(--blue), var(--indigo)); color: #fff; }
+.lang button:hover:not([aria-pressed="true"]) { color: var(--blue); }
+@media (max-width: 900px) { .nav nav { gap: 12px; } }
