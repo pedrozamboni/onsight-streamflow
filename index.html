@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Onsight AI · Streamflow</title>
+<meta name="description" content="Onsight AI Streamflow: catchment delineation, hydro-meteorological data and AI streamflow forecasts for any river outlet, plus camera-based river gauging.">
+<meta property="og:title" content="Onsight AI · Streamflow">
+<meta property="og:description" content="From any river outlet to catchment, data and AI streamflow forecasts.">
+<meta property="og:image" content="assets/forecast-7d.jpg">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#top"><span class="mark logo-mask" aria-hidden="true"></span><span class="word">Onsight AI</span><span class="prod">Streamflow</span></a>
+  <nav>
+    <a href="#platform">Platform</a>
+    <a href="#forecasts">Forecasts</a>
+    <a href="#camera">Camera gauge</a>
+    <a class="btn btn-sm" href="#contact">Contact</a>
+  </nav>
+</header>
+
+<section class="hero" id="top">
+  <div class="hero-inner">
+    <div class="hero-text">
+      <span class="eyebrow">Version 1 · now in development</span>
+      <h1>From any river outlet to <span>forecasts you can act on</span></h1>
+      <p>Pick a point on a river. Streamflow delineates the catchment, assembles its rainfall, temperature and evaporation history, and runs AI forecasts for the days, months and decades ahead.</p>
+      <div class="cta">
+        <a class="btn btn-light" href="#contact">Get in touch</a>
+        <a class="btn btn-ghost" href="#demo">Watch the demo</a>
+      </div>
+    </div>
+    <figure class="hero-shot" id="demo">
+      <video controls playsinline preload="none" poster="assets/map.jpg">
+        <source src="assets/demo.mp4" type="video/mp4">
+      </video>
+      <figcaption>Product walkthrough: sign in, explore gauges, delineate a new site and run the demo forecasts.</figcaption>
+    </figure>
+  </div>
+  <svg class="waves" viewBox="0 0 800 200" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 120 C150 80 250 160 400 120 S650 80 800 120 V200 H0Z" fill="rgba(255,255,255,0.06)"/>
+    <path d="M0 150 C170 110 270 190 420 150 S660 110 800 150 V200 H0Z" fill="rgba(255,255,255,0.08)"/>
+  </svg>
+</section>
+
+<section class="stats" aria-label="Key figures">
+  <div><b>1,025</b><span>benchmark gauges with published catchments</span></div>
+  <div><b>4</b><span>forecast horizons, from 7 days to 2100</span></div>
+  <div><b>1 click</b><span>to delineate a new catchment from any outlet</span></div>
+  <div><b>Daily</b><span>data updates, with hourly support on the way</span></div>
+</section>
+
+<section class="block" id="platform">
+  <div class="block-head">
+    <span class="eyebrow dark">The platform</span>
+    <h2>Everything about a river, in one place</h2>
+  </div>
+
+  <div class="feature">
+    <div class="feature-text">
+      <h3>Explore benchmark catchments</h3>
+      <p>Browse more than a thousand gauged river basins from the CAMELS-BR and CABra benchmark datasets. Each one opens with its boundary, its climate and streamflow series, and its catchment attributes, ready to compare with our own data archive.</p>
+    </div>
+    <img src="assets/map.jpg" alt="Map of benchmark gauges with the gauge list" loading="lazy">
+  </div>
+
+  <div class="feature rev">
+    <div class="feature-text">
+      <h3>Delineate any outlet</h3>
+      <p>Click the map or type coordinates. Streamflow traces the catchment upstream on global hydrography, snaps to the river network and extracts precipitation, temperature and evapotranspiration averaged over the basin, kept up to date every day.</p>
+    </div>
+    <img src="assets/delineate.jpg" alt="A newly delineated catchment with its climate series" loading="lazy">
+  </div>
+</section>
+
+<section class="block alt" id="forecasts">
+  <div class="block-head">
+    <span class="eyebrow dark">Forecasts</span>
+    <h2>AI streamflow forecasts with honest uncertainty</h2>
+    <p>Our LSTM models are trained across hundreds of catchments, so they can forecast rivers that have never been gauged. Every forecast comes with its uncertainty band.</p>
+  </div>
+  <div class="horizons">
+    <div><b>7 days</b><span>Short-range daily flows with 90 % and 95 % bands</span></div>
+    <div><b>3 months</b><span>Sub-seasonal daily outlook</span></div>
+    <div><b>6 months</b><span>Seasonal monthly means against climatology</span></div>
+    <div><b>To 2100</b><span>Climate projections as annual means and long-term trends</span></div>
+  </div>
+  <div class="shots">
+    <figure><img src="assets/forecast-7d.jpg" alt="7-day forecast with uncertainty bands" loading="lazy"><figcaption>Short-range forecast</figcaption></figure>
+    <figure><img src="assets/projection-2100.jpg" alt="Streamflow projection to 2100" loading="lazy"><figcaption>Climate projection</figcaption></figure>
+  </div>
+  <p class="note">The forecasts shown are illustrative outputs from demonstration models. Our team is integrating the trained LSTM models into the platform now.</p>
+</section>
+
+<section class="block" id="camera">
+  <div class="feature">
+    <div class="feature-text">
+      <span class="eyebrow dark">Coming soon</span>
+      <h3>Stereo-camera river gauge</h3>
+      <p>We are building a stereo camera that measures river level and discharge from images, without sensors in the water. Its readings and photos will appear next to each catchment in the platform, giving the forecasts live observations to learn from.</p>
+    </div>
+    <div class="camera-card" aria-hidden="true">
+      <div class="cam-icon"></div>
+      <div class="cam-lines"><span></span><span></span><span></span></div>
+      <p>Level · Discharge · Images</p>
+    </div>
+  </div>
+</section>
+
+<section class="block alt" id="roadmap">
+  <div class="block-head">
+    <span class="eyebrow dark">Roadmap</span>
+    <h2>What comes next</h2>
+  </div>
+  <ol class="roadmap">
+    <li><b>Trained LSTM models</b><span>Replacing the demo models with our trained forecasting models.</span></li>
+    <li><b>Camera gauge integration</b><span>Live river level and discharge from the stereo camera.</span></li>
+    <li><b>Germany, hourly and daily</b><span>Extending coverage beyond South America, with hourly data.</span></li>
+  </ol>
+</section>
+
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <span class="mark-lg logo-mask" aria-hidden="true"></span>
+    <h2>Talk to us</h2>
+    <p>Interested in forecasts for your river, a pilot with the camera gauge, or working together? We'd like to hear from you.</p>
+    <div class="cta">
+      <a class="btn btn-light" id="email-link" href="mailto:CONTACT_EMAIL">CONTACT_EMAIL</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/company/onsightai/" target="_blank" rel="noopener">Follow us on LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <span>© 2026 Onsight AI</span>
+  <span>Benchmark data: CAMELS-BR and CABra. Map data: Esri, HERE, Garmin, © OpenStreetMap contributors.</span>
+</footer>
+
+</body>
+</html>
