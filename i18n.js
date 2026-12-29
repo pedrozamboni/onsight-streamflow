@@ -48,7 +48,6 @@
     ia3_b: "Answers questions", ia3: "“How is the Taquari today?” “What is the chance of a flood next week?”",
     ia4_b: "Explains", ia4: "Why the forecast changed, with daily or weekly briefs.",
     ia5_b: "Acts with your permission", ia5: "Acknowledges alerts, adjusts thresholds, adds sites and schedules reports.",
-    ia_ch5: "In-platform chat",
     ia_safe: "Every number comes from our forecasting engine and is never made up by the AI. Critical alerts are also sent by SMS and e-mail, and Iara supports, never replaces, official warnings from civil defence, CEMADEN and ANA.",
     rp_eyebrow: "From the past to 2100", rp_title: "The history and future of any river in Brazil",
     rp_text: "Our AI reconstructs daily streamflow at any point on a river, even where there has never been a gauge, from 1980 to today, and projects climate scenarios to 2100. From this we produce complete hydrology reports for any point in Brazil.",
