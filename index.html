@@ -116,30 +116,36 @@
   <p class="addons" data-i18n="addons">Também disponível: <b>Flow API</b> (API e integração com FEWS), <b>Flow Custom</b> (ajuste da IA às suas estações e reservatórios) e <b>Flow History</b> (simulação histórica, tempos de retorno e índices de cheia e seca).</p>
 </section>
 
-<section class="block" id="iara">
-  <div class="iara">
-    <div class="iara-text">
-      <span class="eyebrow dark">Flow Watch · Iara</span>
-      <span class="status sm" data-i18n="st_iara">Em breve</span>
+<section class="iara-band" id="iara">
+  <div class="iara-wrap">
+    <div class="iara-head">
+      <span class="eyebrow">Flow Watch · Iara</span>
+      <span class="status sm light" data-i18n="st_iara">Em breve</span>
       <h2 data-i18n="ia_title">Conheça a Iara, a assistente de IA que vigia seus rios</h2>
-      <p data-i18n="ia_text">Você não precisa abrir a plataforma todos os dias. Depois de cada previsão, a Iara acompanha os seus pontos e só escreve quando algo importa, em linguagem simples, no canal que você já usa.</p>
-      <ul class="iara-list">
-        <li data-i18n="ia1"><b>Vigia</b> cada ponto após cada previsão: seus limites de alerta, cheias, estiagens, reservatórios e câmeras.</li>
-        <li data-i18n="ia2"><b>Avisa só o que mudou</b>, com a chance, o dia provável do pico e o motivo.</li>
-        <li data-i18n="ia3"><b>Responde perguntas</b>: “Como está o Taquari hoje?”, “Qual a chance de cheia na próxima semana?”</li>
-        <li data-i18n="ia4"><b>Explica</b> por que a previsão mudou e envia boletins diários ou semanais.</li>
-        <li data-i18n="ia5"><b>Age com a sua permissão</b>: confirma alertas, ajusta limites, adiciona novos pontos e agenda relatórios.</li>
-      </ul>
-      <p class="channels" data-i18n="ia_ch">WhatsApp · e-mail · SMS · Teams / Slack · chat na plataforma</p>
-      <p class="note-left" data-i18n="ia_safe">Todo número vem do nosso motor de previsão, nunca é inventado pela IA. Os alertas críticos também saem por SMS e e-mail, e a Iara apoia, sem substituir, os avisos oficiais da Defesa Civil, CEMADEN e ANA.</p>
+      <p data-i18n="ia_text">Você não precisa abrir a plataforma todos os dias. A Iara acompanha os seus pontos depois de cada previsão e só escreve quando algo importa, no canal que você já usa.</p>
     </div>
-    <div class="chat" aria-label="Exemplo de mensagem da Iara">
-      <div class="chat-head"><span class="chat-av" aria-hidden="true">I</span><div><b>Iara · Onsight AI</b><small data-i18n="ch_sub">Flow Watch</small></div></div>
-      <div class="bubble in" data-i18n="ch1">Olá, sou a Iara, da Onsight AI. 👋 Novidade em <b>Campo Bom</b>: a chance de passar o nível de alerta nos próximos 3 dias subiu de 10 % para <b>35 %</b>. Pico provável em 02/05 (faixa 01 a 04/05).</div>
-      <div class="bubble in" data-i18n="ch2">Motivo: previsão de 120 mm de chuva na quinta-feira, com o solo já úmido. Quer que eu envie o relatório em PDF?</div>
-      <div class="bubble out" data-i18n="ch3">Sim, e me avise se passar de 50 %.</div>
-      <div class="bubble in" data-i18n="ch4">Combinado. ✅ Relatório enviado e alerta de 50 % ativado para Campo Bom.</div>
-      <p class="chat-note" data-i18n="ch_note">Exemplo ilustrativo</p>
+    <div class="iara-grid">
+      <div class="phone" aria-label="Exemplo de conversa com a Iara">
+        <div class="phone-top"><span class="chat-av" aria-hidden="true">I</span><div><b>Iara</b><small data-i18n="ch_sub">Onsight AI · online</small></div></div>
+        <div class="phone-body">
+          <div class="bubble in" data-i18n="ch1">Olá, sou a Iara, da Onsight AI. 👋 Em <b>Campo Bom</b>, a chance de passar o nível de alerta nos próximos 3 dias subiu de 10 % para <b>35 %</b>. Pico provável em 02/05.</div>
+          <div class="bubble in" data-i18n="ch2">Motivo: 120 mm de chuva previstos para quinta-feira, com o solo já úmido. Quer o relatório em PDF?</div>
+          <div class="bubble out" data-i18n="ch3">Sim, e me avise se passar de 50 %.</div>
+          <div class="bubble in" data-i18n="ch4">Combinado ✅ Relatório enviado e alerta de 50 % ativado.</div>
+        </div>
+        <p class="chat-note" data-i18n="ch_note">Exemplo ilustrativo</p>
+      </div>
+      <ul class="iara-feats">
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></span><div><b data-i18n="ia1_b">Vigia</b><span data-i18n="ia1">Cada ponto após cada previsão: limites de alerta, cheias, estiagens, reservatórios e câmeras.</span></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8a6 6 0 0 0-12 0c0 7-3 9-3 9h18s-3-2-3-9"/><path d="M13.7 21a2 2 0 0 1-3.4 0"/></svg></span><div><b data-i18n="ia2_b">Avisa só o que mudou</b><span data-i18n="ia2">Com a chance, o dia provável do pico e o motivo.</span></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg></span><div><b data-i18n="ia3_b">Responde perguntas</b><span data-i18n="ia3">“Como está o Taquari hoje?” “Qual a chance de cheia na próxima semana?”</span></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg></span><div><b data-i18n="ia4_b">Explica</b><span data-i18n="ia4">Por que a previsão mudou, com boletins diários ou semanais.</span></div></li>
+        <li><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 12l2 2 4-4"/><path d="M12 22c5.5 0 10-4.5 10-10S17.5 2 12 2 2 6.5 2 12s4.5 10 10 10z"/></svg></span><div><b data-i18n="ia5_b">Age com a sua permissão</b><span data-i18n="ia5">Confirma alertas, ajusta limites, adiciona pontos e agenda relatórios.</span></div></li>
+      </ul>
+    </div>
+    <div class="iara-foot">
+      <div class="chips"><span>WhatsApp</span><span>E-mail</span><span>SMS</span><span>Teams / Slack</span><span data-i18n="ia_ch5">Chat na plataforma</span></div>
+      <p data-i18n="ia_safe">Todo número vem do nosso motor de previsão, nunca é inventado pela IA. Alertas críticos também saem por SMS e e-mail, e a Iara apoia, sem substituir, os avisos oficiais da Defesa Civil, CEMADEN e ANA.</p>
     </div>
   </div>
 </section>
