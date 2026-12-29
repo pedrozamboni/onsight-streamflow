@@ -17,8 +17,8 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=202612291837">
-<script src="i18n.js?v=202612291837" defer></script>
+<link rel="stylesheet" href="style.css?v=202612291839">
+<script src="i18n.js?v=202612291839" defer></script>
 </head>
 <body>
 
@@ -27,8 +27,8 @@
   <nav>
     <a href="#forecasts" data-i18n="nav_forecasts">Previsões</a>
     <a href="#camera" data-i18n="nav_camera">Câmeras</a>
-    <a href="#iara">Iara</a>
     <a href="#reports" data-i18n="nav_reports">Relatórios</a>
+    <a href="#iara">Iara</a>
     <a href="#cases" data-i18n="nav_cases">Casos</a>
     <a href="#papers" data-i18n="nav_papers">Artigos</a>
     <a href="#about" data-i18n="nav_about">Sobre</a>
@@ -107,13 +107,65 @@
     <div><small data-i18n="h3_t">90 dias</small><b>Flow Season</b><span data-i18n="h3">A próxima estação chuvosa ou seca</span></div>
     <div><small data-i18n="h4_t">180 a 365 dias</small><b>Flow Outlook</b><span data-i18n="h4">Planejamento anual, contratos e risco hídrico, com saída diária</span></div>
   </div>
-  <div class="engines">
-    <div><b data-i18n="e1_b">IA neural</b><span data-i18n="e1">A previsão probabilística mais precisa</span></div>
-    <div><b data-i18n="e2_b">IA + física</b><span data-i18n="e2">Modelo híbrido que mostra umidade do solo e armazenamentos</span></div>
-    <div><b data-i18n="e3_b">Balanço de água</b><span data-i18n="e3">IA que conserva a massa: entrada = saída + armazenamento</span></div>
-    <div><b data-i18n="e4_b">Rede de rios</b><span data-i18n="e4">Conecta as bacias ao longo da rede de drenagem</span></div>
+  <div class="ops">
+    <div class="sub-head">
+      <h3 data-i18n="op_title">Modelagem operacional de vazão</h3>
+      <p data-i18n="op_text">Todos os dias, de forma automática, para qualquer ponto de rio do Brasil.</p>
+    </div>
+    <ol class="steps">
+      <li><b data-i18n="op1_b">Coleta</b><span data-i18n="op1">Chuva medida por satélite e pluviômetros, previsões do tempo globais, estações da ANA e cenários climáticos.</span></li>
+      <li><b data-i18n="op2_b">Preparação</b><span data-i18n="op2">Delimitamos a bacia do ponto e calculamos a média de cada dado sobre ela, com correção de viés.</span></li>
+      <li><b data-i18n="op3_b">IA</b><span data-i18n="op3">Modelos treinados em décadas de dados de centenas de bacias brasileiras transformam chuva em vazão.</span></li>
+      <li><b data-i18n="op4_b">Roda todo dia</b><span data-i18n="op4">Nova previsão a cada dia, refeita quando chegam dados melhores e comparada com a vazão medida.</span></li>
+      <li><b data-i18n="op5_b">Entrega</b><span data-i18n="op5">Plataforma, alertas, API e relatórios, com faixas de incerteza e probabilidades.</span></li>
+    </ol>
+    <div class="tiers">
+      <div><small data-i18n="t1_s">em horas</small><b data-i18n="t1_b">Previsão do dia</b><span data-i18n="t1">com os dados mais rápidos e a previsão do tempo</span></div>
+      <div><small data-i18n="t2_s">1 a 5 dias</small><b data-i18n="t2_b">Refeita</b><span data-i18n="t2">com chuva consolidada de melhor qualidade</span></div>
+      <div><small data-i18n="t3_s">meses</small><b data-i18n="t3_b">Consolidada</b><span data-i18n="t3">com a base de clima de referência do Brasil</span></div>
+      <div><small data-i18n="t4_s">sempre</small><b data-i18n="t4_b">Verificada</b><span data-i18n="t4">contra a vazão medida pelas estações da ANA</span></div>
+    </div>
+  </div>
+
+  <div class="models">
+    <div class="sub-head">
+      <h3 data-i18n="md_title">Os modelos</h3>
+      <p data-i18n="md_text">Cada produto usa o motor que vai melhor para ele. Todos são conjuntos de seis modelos treinados de forma independente, para que a incerteza seja real e não um palpite.</p>
+    </div>
+    <div class="engines">
+      <div><b data-i18n="e1_b">IA neural</b><span data-i18n="e1">A previsão probabilística mais precisa: a faixa completa de vazões possíveis e a chance de cada nível.</span></div>
+      <div><b data-i18n="e2_b">IA + física</b><span data-i18n="e2">Modelo híbrido: a IA ajusta um modelo hidrológico e mostra umidade do solo, armazenamentos e recessão.</span></div>
+      <div><b data-i18n="e3_b">Balanço de água</b><span data-i18n="e3">IA que conserva a massa: entrada = saída + armazenamento, ideal para estiagens e longo prazo.</span></div>
+      <div><b data-i18n="e4_b">Rede de rios</b><span data-i18n="e4">Conecta as bacias ao longo da rede de drenagem, para os grandes rios e os efeitos de remanso.</span></div>
+    </div>
+    <p class="models-note" data-i18n="md_note">Treinados apenas com dados publicados (CAMELS-BR e CABra) e ajustáveis às estações e reservatórios de cada cliente.</p>
   </div>
   <p class="addons" data-i18n="addons">Também disponível: <b>Flow API</b> (API e integração com FEWS), <b>Flow Custom</b> (ajuste da IA às suas estações e reservatórios) e <b>Flow History</b> (simulação histórica, tempos de retorno e índices de cheia e seca).</p>
+</section>
+
+<section class="block" id="reports">
+  <div class="block-head">
+    <span class="eyebrow dark" data-i18n="rp_eyebrow">Do passado a 2100</span>
+    <h2 data-i18n="rp_title">A história e o futuro de qualquer rio do Brasil</h2>
+    <p data-i18n="rp_text">Nossa IA reconstrói a vazão diária de qualquer ponto de rio, mesmo onde nunca houve estação, desde 1980 até hoje, e projeta cenários climáticos até 2100. Com isso, geramos relatórios hidrológicos completos para qualquer ponto do Brasil.</p>
+  </div>
+  <div class="reports">
+    <div class="report">
+      <span class="r-years">1980 → hoje</span><span class="status sm" data-i18n="st_soon">Em breve</span>
+      <h3 data-i18n="r1_t">Reconstrução histórica</h3>
+      <p data-i18n="r1">Séries diárias de vazão para qualquer rio, com faixa de incerteza, preenchendo lacunas e locais sem medição.</p>
+    </div>
+    <div class="report">
+      <span class="r-years" data-i18n="r2_y">até 2100</span><span class="status sm" data-i18n="st_soon2">Em breve</span>
+      <h3 data-i18n="r2_t">Cenários climáticos</h3>
+      <p data-i18n="r2">Como a vazão pode mudar nas próximas décadas, com médias anuais, tendências e faixas de incerteza.</p>
+    </div>
+    <div class="report featured">
+      <span class="r-years" data-i18n="r3_y">qualquer ponto</span><span class="status sm light" data-i18n="st_soon3">Em breve</span>
+      <h3 data-i18n="r3_t">Relatórios hidrológicos</h3>
+      <p data-i18n="r3">Curva de permanência, vazões de referência (Q90, Q95, Q7,10), cheias por tempo de retorno, secas e balanço hídrico, prontos para outorgas, projetos e estudos.</p>
+    </div>
+  </div>
 </section>
 
 <section class="iara-band" id="iara">
@@ -145,31 +197,6 @@
     </div>
     <div class="iara-foot">
       <p data-i18n="ia_safe">Todo número vem do nosso motor de previsão, nunca é inventado pela IA. Alertas críticos também saem por SMS e e-mail, e a Iara apoia, sem substituir, os avisos oficiais da Defesa Civil, CEMADEN e ANA.</p>
-    </div>
-  </div>
-</section>
-
-<section class="block" id="reports">
-  <div class="block-head">
-    <span class="eyebrow dark" data-i18n="rp_eyebrow">Do passado a 2100</span>
-    <h2 data-i18n="rp_title">A história e o futuro de qualquer rio do Brasil</h2>
-    <p data-i18n="rp_text">Nossa IA reconstrói a vazão diária de qualquer ponto de rio, mesmo onde nunca houve estação, desde 1980 até hoje, e projeta cenários climáticos até 2100. Com isso, geramos relatórios hidrológicos completos para qualquer ponto do Brasil.</p>
-  </div>
-  <div class="reports">
-    <div class="report">
-      <span class="r-years">1980 → hoje</span><span class="status sm" data-i18n="st_soon">Em breve</span>
-      <h3 data-i18n="r1_t">Reconstrução histórica</h3>
-      <p data-i18n="r1">Séries diárias de vazão para qualquer rio, com faixa de incerteza, preenchendo lacunas e locais sem medição.</p>
-    </div>
-    <div class="report">
-      <span class="r-years" data-i18n="r2_y">até 2100</span><span class="status sm" data-i18n="st_soon2">Em breve</span>
-      <h3 data-i18n="r2_t">Cenários climáticos</h3>
-      <p data-i18n="r2">Como a vazão pode mudar nas próximas décadas, com médias anuais, tendências e faixas de incerteza.</p>
-    </div>
-    <div class="report featured">
-      <span class="r-years" data-i18n="r3_y">qualquer ponto</span><span class="status sm light" data-i18n="st_soon3">Em breve</span>
-      <h3 data-i18n="r3_t">Relatórios hidrológicos</h3>
-      <p data-i18n="r3">Curva de permanência, vazões de referência (Q90, Q95, Q7,10), cheias por tempo de retorno, secas e balanço hídrico, prontos para outorgas, projetos e estudos.</p>
     </div>
   </div>
 </section>
