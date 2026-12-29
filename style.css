@@ -212,3 +212,23 @@ a.p-link { background: linear-gradient(90deg, var(--blue), var(--indigo)); color
   .case-stats b { font-size: 22px; }
   .papers { grid-template-columns: 1fr; }
 }
+
+/* case gallery */
+.case-gallery { display: grid; grid-template-columns: repeat(4, 1fr); gap: 18px; max-width: 1180px; margin: 0 auto 36px; }
+.case-gallery figure { margin: 0; }
+.case-gallery img { border-radius: 10px; border: 1px solid var(--line); box-shadow: 0 12px 34px rgba(15,27,51,.10); transition: transform .2s; }
+.case-gallery img:hover { transform: translateY(-3px); }
+.case-gallery figcaption { font-size: 13px; color: var(--ink-2); margin-top: 10px; line-height: 1.5; }
+.case-body .btn { margin: 4px 0 20px; }
+.case2 { max-width: 1180px; margin: 56px auto 0; padding: 32px; border: 1px solid var(--line); border-radius: 16px; background: var(--bg); }
+.case2 h3 { font-size: 22px; font-weight: 600; margin-bottom: 6px; }
+.case2 > p { color: var(--ink-2); margin: 0 0 20px; }
+.case2-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.case2-stats div { background: #fff; border: 1px solid var(--line); border-radius: 12px; padding: 18px; border-top: 3px solid var(--blue); }
+.case2-stats b { display: block; font: 600 24px Jost, sans-serif; color: var(--blue); }
+.case2-stats span { font-size: 14px; color: var(--ink-2); }
+.person { grid-template-columns: 1fr; }
+@media (max-width: 900px) {
+  .case-gallery { grid-template-columns: 1fr 1fr; }
+  .case2-stats { grid-template-columns: 1fr; }
+}

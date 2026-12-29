@@ -7,7 +7,7 @@
 <meta name="description" content="Onsight AI: a primeira IA para rios do Brasil. Previsões de vazão com IA para qualquer ponto de um rio e câmeras que medem nível e vazão.">
 <meta property="og:title" content="Onsight AI · Medimos e prevemos os rios do Brasil">
 <meta property="og:description" content="A primeira IA para rios do Brasil: previsões de vazão para qualquer ponto de um rio e câmeras que medem nível e vazão.">
-<meta property="og:image" content="assets/forecast-7d.jpg">
+<meta property="og:image" content="assets/map.jpg">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate" hreflang="pt-BR" href="?lang=pt">
 <link rel="alternate" hreflang="en" href="?lang=en">
@@ -107,29 +107,42 @@
     <div><b data-i18n="e3_b">Balanço de água</b><span data-i18n="e3">IA que conserva a massa: entrada = saída + armazenamento</span></div>
     <div><b data-i18n="e4_b">Rede de rios</b><span data-i18n="e4">Conecta as bacias ao longo da rede de drenagem</span></div>
   </div>
-  <div class="shots">
-    <figure><img src="assets/forecast-7d.jpg" alt="Previsão de 7 dias com faixas de incerteza" data-i18n-alt="s1_alt" loading="lazy"><figcaption data-i18n="s1">Previsão de curto prazo</figcaption></figure>
-    <figure><img src="assets/projection-2100.jpg" alt="Projeção de vazão até 2100" data-i18n-alt="s2_alt" loading="lazy"><figcaption data-i18n="s2">Cenário climático até 2100</figcaption></figure>
-  </div>
   <p class="addons" data-i18n="addons">Também disponível: <b>Flow API</b> (API e integração com FEWS), <b>Flow Custom</b> (ajuste da IA às suas estações e reservatórios) e <b>Flow History</b> (simulação histórica, tempos de retorno e índices de cheia e seca).</p>
-  <p class="note" data-i18n="fc_note">As previsões mostradas são resultados ilustrativos de modelos de demonstração. Nossa equipe está finalizando a integração dos modelos de IA treinados à plataforma.</p>
 </section>
 
 <section class="block case" id="cases">
   <div class="block-head">
-    <span class="eyebrow dark" data-i18n="cs_eyebrow">Caso · Rio Grande do Sul, maio de 2024</span>
-    <h2 data-i18n="cs_title">A maior cheia da história do RS, vista pela nossa IA</h2>
-    <p data-i18n="cs_text">Testamos nossa IA nas 27 bacias do Guaíba (Taquari-Antas, Caí, Sinos e Jacuí) com um modelo que nunca viu os anos de 2010 a 2024. Com a chuva observada de abril a junho de 2024, ele reconstruiu a cheia dia a dia, com a chance de passar cada nível de inundação.</p>
+    <span class="eyebrow dark" data-i18n="cs_eyebrow">Casos · Cheia do Rio Grande do Sul, 2024</span>
+    <h2 data-i18n="cs_title">E se a nossa IA estivesse rodando antes da enchente?</h2>
+    <p data-i18n="cs_text">Reconstituímos, dia a dia, o que a IA da Onsight AI teria previsto em seis bacias do RS em abril e maio de 2024, usando em cada dia só as informações que existiam naquele momento: chuva medida pelo CPC, pluviômetros telemétricos da ANA e a previsão do tempo para os 10 dias seguintes.</p>
   </div>
   <div class="case-stats">
-    <div><b data-i18n="cs1_b">13 de 15</b><span data-i18n="cs1">estações com o pico observado dentro da faixa de 90 % da IA</span></div>
-    <div><b data-i18n="cs2_b">1 a 2 dias</b><span data-i18n="cs2">de erro no momento do pico, na maioria das estações</span></div>
-    <div><b data-i18n="cs3_b">48 % × 14 %</b><span data-i18n="cs3">chance de cheia de 10 anos onde ela aconteceu, contra onde não aconteceu</span></div>
-    <div><b data-i18n="cs4_b">7 estações</b><span data-i18n="cs4">falharam durante a cheia; ali a IA deu a única estimativa</span></div>
+    <div><b>53 %</b><span data-i18n="cs1">chance de passar o recorde histórico em Campo Bom já em 26/04, sete dias antes do pico</span></div>
+    <div><b data-i18n="cs2_b">5 de 6</b><span data-i18n="cs2">bacias com o pico observado dentro da faixa de 80 % prevista pela IA</span></div>
+    <div><b data-i18n="cs3_b">±2 dias</b><span data-i18n="cs3">de erro máximo na data do pico (previsão emitida em 28/04)</span></div>
+    <div><b data-i18n="cs4_b">3 de 3</b><span data-i18n="cs4">bacias que não bateram o recorde receberam chance baixa, como deveria</span></div>
+  </div>
+  <div class="case-gallery">
+    <figure><img src="assets/cases/rs2024_campo_bom.jpg" alt="Campo Bom: previsão da IA emitida em 28/04 e chance de passar o recorde" data-i18n-alt="cg1_alt" loading="lazy"><figcaption data-i18n="cg1">Campo Bom (Rio dos Sinos): chance de recorde de 53 % a 64 %; pico previsto para 02/05, ocorreu em 03/05.</figcaption></figure>
+    <figure><img src="assets/cases/rs2024_dona_francisca.jpg" alt="Dona Francisca: previsão da IA e chance de passar o recorde" data-i18n-alt="cg2_alt" loading="lazy"><figcaption data-i18n="cg2">Dona Francisca (Jacuí, 14.000 km²): a chance subiu de 26 % para 60 % a cada nova previsão.</figcaption></figure>
+    <figure><img src="assets/cases/rs2024_barca_do_cai.jpg" alt="Barca do Caí: previsão da IA e chance de passar o recorde" data-i18n-alt="cg3_alt" loading="lazy"><figcaption data-i18n="cg3">Barca do Caí (Rio Caí): chance de recorde de até 39 % antes do pico.</figcaption></figure>
+    <figure><img src="assets/cases/rs2024_resumo.jpg" alt="Resumo das seis bacias" data-i18n-alt="cg4_alt" loading="lazy"><figcaption data-i18n="cg4">Resumo das seis bacias: chance de recorde por dia de emissão e erro do pico.</figcaption></figure>
   </div>
   <div class="case-body">
-    <p data-i18n="cs_p1">Um único número não basta: a previsão mediana apontou cheia rara em apenas 5 das 14 estações onde ela ocorreu, enquanto as probabilidades subiram nos dias certos e separaram as bacias que inundaram. Em Passo Montenegro, onde a estação parou de medir, a IA indicou 55 % de chance de passar a cheia de 10 anos.</p>
-    <p class="note-left" data-i18n="cs_note">Resultados preliminares de um único modelo, em simulação com chuva observada (não uma previsão antecipada). Os modelos finais, em treinamento, devem ter desempenho melhor.</p>
+    <p data-i18n="cs_p1"><b>Onde a IA ainda erra:</b> em três bacias a vazão máxima foi subestimada. No baixo Sinos (São Leopoldo), o rio foi represado pelo nível alto do Guaíba, um efeito que a IA ainda não representa. A próxima etapa é acoplar modelos de propagação nos grandes rios.</p>
+    <p data-i18n="cs_p2"><b>Por que isso importa:</b> a IA entrega probabilidade, não um número só. Saber que há “60 % de chance de passar o recorde” dá à defesa civil, às concessionárias e às seguradoras dias de antecedência para agir.</p>
+    <a class="btn btn-sm" href="assets/cases/rs2024_previsao_dia_a_dia.pdf" target="_blank" rel="noopener" data-i18n="cs_pdf">Ver as seis bacias (PDF) →</a>
+    <p class="note-left" data-i18n="cs_note">Reconstituição com dados reais de 2024. Limitações: sem chuva de satélite nos dias mais recentes; previsão do tempo a partir de estatísticas do conjunto; faixas de pico e data estimadas a partir das faixas diárias da IA nos três cenários de chuva. Os modelos finais estão em treinamento. Dados: CPC/NOAA, ANA (rede telemétrica), Google WeatherNext 3 via dynamical.org (CC BY 4.0).</p>
+  </div>
+
+  <div class="case2">
+    <h3 data-i18n="c2_title">A mesma cheia em 27 bacias do Guaíba</h3>
+    <p data-i18n="c2_text">Com um modelo que nunca viu os anos de 2010 a 2024 e a chuva observada, a IA reconstruiu a cheia nas bacias do Taquari-Antas, Caí, Sinos e Jacuí.</p>
+    <div class="case2-stats">
+      <div><b data-i18n="c21_b">13 de 15</b><span data-i18n="c21">estações com o pico observado dentro da faixa de 90 %</span></div>
+      <div><b data-i18n="c22_b">48 % × 14 %</b><span data-i18n="c22">chance de cheia de 10 anos onde ela aconteceu, contra onde não aconteceu</span></div>
+      <div><b data-i18n="c23_b">7 estações</b><span data-i18n="c23">falharam durante a cheia; ali a IA deu a única estimativa</span></div>
+    </div>
   </div>
 </section>
 
@@ -181,7 +194,6 @@
     <p data-i18n="ab_text">A Onsight AI nasceu da pesquisa em inteligência artificial, hidrologia e sensoriamento. Unimos modelos de IA treinados em dados brasileiros com câmeras de baixo custo para que qualquer rio do país possa ser medido e previsto, com a incerteza sempre à vista.</p>
   </div>
   <div class="person">
-    <div class="avatar" aria-hidden="true">PZ</div>
     <div class="person-text">
       <h3>Dr. Pedro Zamboni</h3>
       <p class="role" data-i18n="p_role">Onsight AI · Doutorado em Recursos Hídricos e Saneamento</p>
