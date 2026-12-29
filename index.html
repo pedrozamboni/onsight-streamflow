@@ -4,9 +4,9 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Onsight AI · Streamflow</title>
-<meta name="description" content="Onsight AI Streamflow: delimitação de bacias, dados hidrometeorológicos e previsões de vazão com IA para qualquer ponto de um rio, além de monitoramento fluvial por câmera.">
-<meta property="og:title" content="Onsight AI · Streamflow">
-<meta property="og:description" content="De qualquer ponto de um rio à bacia, aos dados e a previsões de vazão com IA.">
+<meta name="description" content="Onsight AI: a primeira IA dedicada aos rios do Brasil. Previsões de vazão com IA para qualquer ponto de um rio e câmeras que medem nível e vazão.">
+<meta property="og:title" content="Onsight AI · Medimos e prevemos os rios do Brasil">
+<meta property="og:description" content="A primeira IA dedicada aos rios do Brasil: previsões de vazão para qualquer ponto de um rio e câmeras que medem nível e vazão.">
 <meta property="og:image" content="assets/forecast-7d.jpg">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="alternate" hreflang="pt-BR" href="?lang=pt">
@@ -24,7 +24,8 @@
   <nav>
     <a href="#platform" data-i18n="nav_platform">Plataforma</a>
     <a href="#forecasts" data-i18n="nav_forecasts">Previsões</a>
-    <a href="#camera" data-i18n="nav_camera">Câmera</a>
+    <a href="#camera" data-i18n="nav_camera">Câmeras</a>
+    <a href="#about" data-i18n="nav_about">Sobre</a>
     <div class="lang" role="group" aria-label="Idioma / Language">
       <button type="button" data-lang="pt" aria-pressed="true">PT</button>
       <button type="button" data-lang="en" aria-pressed="false">EN</button>
@@ -36,9 +37,9 @@
 <section class="hero" id="top">
   <div class="hero-inner">
     <div class="hero-text">
-      <span class="eyebrow" data-i18n="hero_eyebrow">Versão 1 · em desenvolvimento</span>
-      <h1 data-i18n="hero_title">De qualquer ponto de um rio a <span>previsões para tomar decisões</span></h1>
-      <p data-i18n="hero_text">Escolha um ponto em um rio. O Streamflow delimita a bacia, reúne o histórico de chuva, temperatura e evapotranspiração e gera previsões com IA para os próximos dias, meses e décadas.</p>
+      <span class="badge" data-i18n="hero_eyebrow">A primeira IA dedicada aos rios do Brasil</span>
+      <h1 data-i18n="hero_title">Medimos e prevemos <span>os rios do Brasil</span></h1>
+      <p data-i18n="hero_text">Escolha qualquer ponto de um rio. O Onsight AI delimita a bacia, reúne o histórico de chuva, temperatura e evapotranspiração e gera previsões de vazão com inteligência artificial para o dia seguinte, a semana, a estação e o ano, mesmo onde não existe estação de medição.</p>
       <div class="cta">
         <a class="btn btn-light" href="#contact" data-i18n="cta_contact">Fale conosco</a>
         <a class="btn btn-ghost" href="#demo" data-i18n="cta_demo">Assista à demonstração</a>
@@ -48,7 +49,7 @@
       <video controls playsinline preload="none" poster="assets/map.jpg">
         <source src="assets/demo.mp4" type="video/mp4">
       </video>
-      <figcaption data-i18n="hero_caption">Demonstração do produto: login, exploração das estações, delimitação de um novo ponto e execução das previsões de demonstração.</figcaption>
+      <figcaption data-i18n="hero_caption">Demonstração da versão 1: login, exploração das estações, delimitação de um novo ponto e execução das previsões de demonstração.</figcaption>
     </figure>
   </div>
   <svg class="waves" viewBox="0 0 800 200" preserveAspectRatio="none" aria-hidden="true">
@@ -58,10 +59,10 @@
 </section>
 
 <section class="stats" aria-label="Key figures">
-  <div><b>1.025</b><span data-i18n="stat1">estações de referência com bacias publicadas</span></div>
-  <div><b>4</b><span data-i18n="stat2">horizontes de previsão, de 7 dias até 2100</span></div>
+  <div><b data-i18n="stat1_b">1.025</b><span data-i18n="stat1">bacias de referência no Brasil, com contornos publicados</span></div>
+  <div><b>4</b><span data-i18n="stat2">horizontes de previsão, de 1 dia a 1 ano</span></div>
   <div><b data-i18n="stat3_b">1 clique</b><span data-i18n="stat3">para delimitar uma nova bacia a partir de qualquer ponto</span></div>
-  <div><b data-i18n="stat4_b">Diário</b><span data-i18n="stat4">atualização dos dados, com suporte horário em breve</span></div>
+  <div><b data-i18n="stat4_b">Probabilidades</b><span data-i18n="stat4">cada previsão mostra a chance de cheia ou de seca</span></div>
 </section>
 
 <section class="block" id="platform">
@@ -81,7 +82,7 @@
   <div class="feature rev">
     <div class="feature-text">
       <h3 data-i18n="f2_title">Delimite qualquer ponto</h3>
-      <p data-i18n="f2_text">Clique no mapa ou digite as coordenadas. O Streamflow traça a bacia a montante com hidrografia global, ajusta o ponto à rede de drenagem e extrai precipitação, temperatura e evapotranspiração médias da bacia, atualizadas todos os dias.</p>
+      <p data-i18n="f2_text">Clique no mapa ou digite as coordenadas. A plataforma traça a bacia a montante com hidrografia global, ajusta o ponto à rede de drenagem e extrai precipitação, temperatura e evapotranspiração médias da bacia, atualizadas todos os dias.</p>
     </div>
     <img src="assets/delineate.jpg" alt="Uma bacia recém-delimitada com suas séries climáticas" data-i18n-alt="f2_alt" loading="lazy">
   </div>
@@ -89,34 +90,55 @@
 
 <section class="block alt" id="forecasts">
   <div class="block-head">
-    <span class="eyebrow dark" data-i18n="fc_eyebrow">Previsões</span>
+    <span class="eyebrow dark">Onsight Flow</span>
     <h2 data-i18n="fc_title">Previsões de vazão com IA e incerteza transparente</h2>
-    <p data-i18n="fc_text">Nossos modelos LSTM são treinados em centenas de bacias, por isso conseguem prever rios que nunca foram monitorados. Cada previsão vem com sua faixa de incerteza.</p>
+    <p data-i18n="fc_text">Nossa IA é treinada em centenas de bacias brasileiras, por isso consegue prever rios que nunca foram monitorados. Cada previsão vem com sua faixa de incerteza e com a probabilidade de ultrapassar níveis de cheia ou de seca.</p>
   </div>
   <div class="horizons">
-    <div><b data-i18n="h1_b">7 dias</b><span data-i18n="h1">Vazões diárias de curto prazo com faixas de 90 % e 95 %</span></div>
-    <div><b data-i18n="h2_b">3 meses</b><span data-i18n="h2">Perspectiva subsazonal diária</span></div>
-    <div><b data-i18n="h3_b">6 meses</b><span data-i18n="h3">Médias mensais sazonais comparadas à climatologia</span></div>
-    <div><b data-i18n="h4_b">Até 2100</b><span data-i18n="h4">Projeções climáticas em médias anuais e tendências de longo prazo</span></div>
+    <div><small data-i18n="h1_t">1 dia</small><b>Flow Alert</b><span data-i18n="h1">Alerta de cheias e operação para hoje e amanhã</span></div>
+    <div><small data-i18n="h2_t">7 dias</small><b>Flow Week</b><span data-i18n="h2">Planejamento semanal, reservatórios e logística</span></div>
+    <div><small data-i18n="h3_t">90 dias</small><b>Flow Season</b><span data-i18n="h3">A próxima estação chuvosa ou seca</span></div>
+    <div><small data-i18n="h4_t">180 a 365 dias</small><b>Flow Outlook</b><span data-i18n="h4">Planejamento anual, contratos e risco hídrico, com saída diária</span></div>
+  </div>
+  <div class="engines">
+    <div><b data-i18n="e1_b">IA neural</b><span data-i18n="e1">A previsão probabilística mais precisa</span></div>
+    <div><b data-i18n="e2_b">IA + física</b><span data-i18n="e2">Modelo híbrido que mostra umidade do solo e armazenamentos</span></div>
+    <div><b data-i18n="e3_b">Balanço de água</b><span data-i18n="e3">IA que conserva a massa: entrada = saída + armazenamento</span></div>
+    <div><b data-i18n="e4_b">Rede de rios</b><span data-i18n="e4">Conecta as bacias ao longo da rede de drenagem</span></div>
   </div>
   <div class="shots">
     <figure><img src="assets/forecast-7d.jpg" alt="Previsão de 7 dias com faixas de incerteza" data-i18n-alt="s1_alt" loading="lazy"><figcaption data-i18n="s1">Previsão de curto prazo</figcaption></figure>
-    <figure><img src="assets/projection-2100.jpg" alt="Projeção de vazão até 2100" data-i18n-alt="s2_alt" loading="lazy"><figcaption data-i18n="s2">Projeção climática</figcaption></figure>
+    <figure><img src="assets/projection-2100.jpg" alt="Projeção de vazão até 2100" data-i18n-alt="s2_alt" loading="lazy"><figcaption data-i18n="s2">Cenário climático até 2100</figcaption></figure>
   </div>
-  <p class="note" data-i18n="fc_note">As previsões mostradas são resultados ilustrativos de modelos de demonstração. Nossa equipe está integrando agora os modelos LSTM treinados à plataforma.</p>
+  <p class="addons" data-i18n="addons">Também disponível: <b>Flow API</b> (API e integração com FEWS), <b>Flow Custom</b> (ajuste da IA às suas estações e reservatórios) e <b>Flow History</b> (simulação histórica, tempos de retorno e índices de cheia e seca).</p>
+  <p class="note" data-i18n="fc_note">As previsões mostradas são resultados ilustrativos de modelos de demonstração. Nossa equipe está finalizando a integração dos modelos de IA treinados à plataforma.</p>
 </section>
 
 <section class="block" id="camera">
-  <div class="feature">
-    <div class="feature-text">
-      <span class="eyebrow dark" data-i18n="cam_eyebrow">Em breve</span>
-      <h3 data-i18n="cam_title">Câmera estéreo para monitoramento de rios</h3>
-      <p data-i18n="cam_text">Estamos desenvolvendo uma câmera estéreo que mede o nível e a vazão do rio a partir de imagens, sem sensores dentro da água. As leituras e fotos vão aparecer ao lado de cada bacia na plataforma, trazendo observações em tempo real para as previsões.</p>
+  <div class="block-head">
+    <span class="eyebrow dark">Onsight Gauge</span>
+    <h2 data-i18n="cam_title">Câmeras que medem o rio</h2>
+    <p data-i18n="cam_text">Visão computacional e fotogrametria transformam imagens em nível e vazão, sem sensores dentro da água. As leituras e as fotos aparecem ao lado de cada bacia na plataforma e trazem observações em tempo real para as previsões.</p>
+  </div>
+  <div class="gauges">
+    <div class="gauge">
+      <div class="g-icon mono" aria-hidden="true"><i></i></div>
+      <h3>Gauge Mono</h3>
+      <p class="g-what" data-i18n="g1_w">Uma câmera · nível da água</p>
+      <p data-i18n="g1">A opção de entrada, para monitorar muitos pontos com baixo custo.</p>
     </div>
-    <div class="camera-card" aria-hidden="true">
-      <div class="cam-icon"></div>
-      <div class="cam-lines"><span></span><span></span><span></span></div>
-      <p data-i18n="cam_card">Nível · Vazão · Imagens</p>
+    <div class="gauge featured">
+      <span class="tag" data-i18n="g2_tag">Em validação</span>
+      <div class="g-icon stereo" aria-hidden="true"><i></i><i></i></div>
+      <h3>Gauge Stereo</h3>
+      <p class="g-what" data-i18n="g2_w">Câmera estéreo · nível e vazão</p>
+      <p data-i18n="g2">Nosso diferencial: mede também a vazão a partir das imagens, em 3D.</p>
+    </div>
+    <div class="gauge">
+      <div class="g-icon depth" aria-hidden="true"><i></i></div>
+      <h3>Gauge Depth</h3>
+      <p class="g-what" data-i18n="g3_w">Câmera + LiDAR · nível e vazão</p>
+      <p data-i18n="g3">Precisão a laser para neblina, noite e locais sem régua linimétrica.</p>
     </div>
   </div>
 </section>
@@ -127,17 +149,41 @@
     <h2 data-i18n="rm_title">O que vem a seguir</h2>
   </div>
   <ol class="roadmap">
-    <li><b data-i18n="rm1_b">Modelos LSTM treinados</b><span data-i18n="rm1">Substituição dos modelos de demonstração pelos nossos modelos de previsão treinados.</span></li>
-    <li><b data-i18n="rm2_b">Integração da câmera</b><span data-i18n="rm2">Nível e vazão do rio em tempo real a partir da câmera estéreo.</span></li>
-    <li><b data-i18n="rm3_b">Alemanha, horário e diário</b><span data-i18n="rm3">Ampliação da cobertura para além da América do Sul, com dados horários.</span></li>
+    <li><b data-i18n="rm1_b">Modelos de IA treinados</b><span data-i18n="rm1">Substituição dos modelos de demonstração pela primeira geração dos nossos modelos de IA.</span></li>
+    <li><b data-i18n="rm2_b">Câmeras integradas</b><span data-i18n="rm2">Nível e vazão em tempo real das câmeras Onsight Gauge, direto na plataforma.</span></li>
+    <li><b data-i18n="rm3_b">Alertas e API</b><span data-i18n="rm3">Alertas com probabilidades definidas pelo usuário, API e integração com sistemas de alerta.</span></li>
   </ol>
+</section>
+
+<section class="block" id="about">
+  <div class="block-head">
+    <span class="eyebrow dark" data-i18n="ab_eyebrow">Sobre nós</span>
+    <h2 data-i18n="ab_title">Ciência de ponta aplicada aos rios brasileiros</h2>
+    <p data-i18n="ab_text">A Onsight AI nasceu da pesquisa em inteligência artificial, hidrologia e sensoriamento. Unimos modelos de IA treinados em dados brasileiros com câmeras de baixo custo para que qualquer rio do país possa ser medido e previsto, com a incerteza sempre à vista.</p>
+  </div>
+  <div class="person">
+    <div class="avatar" aria-hidden="true">PZ</div>
+    <div class="person-text">
+      <h3>Dr. Pedro Zamboni</h3>
+      <p class="role" data-i18n="p_role">Onsight AI · Doutorado em Recursos Hídricos e Saneamento</p>
+      <p data-i18n="p_text">Pedro tem doutorado e experiência internacional em pesquisa na Alemanha, atuando na Universidade Técnica de Dresden (TU Dresden), no grupo de Sistemas de Geossensores. O doutorado tratou de melhorar o monitoramento hidrológico com deep learning e fotogrametria, e as publicações recentes incluem visão estéreo de baixo custo para medir o nível de rios.</p>
+      <p class="sk-head" data-i18n="sk_head">Especialista em</p>
+      <ul class="skills">
+        <li data-i18n="sk1">Inteligência artificial</li>
+        <li data-i18n="sk2">IA para hidrologia</li>
+        <li data-i18n="sk3">Processamento de imagens</li>
+        <li data-i18n="sk4">Fotogrametria</li>
+      </ul>
+      <a class="link" href="https://tu-dresden.de/bu/umwelt/geo/ipf/geosensorsysteme/die-professur/beschaeftigte/pedro-zamboni?set_language=en" target="_blank" rel="noopener" data-i18n="p_link">Perfil na TU Dresden →</a>
+    </div>
+  </div>
 </section>
 
 <section class="contact" id="contact">
   <div class="contact-inner">
     <span class="mark-lg logo-mask" aria-hidden="true"></span>
     <h2 data-i18n="ct_title">Fale com a gente</h2>
-    <p data-i18n="ct_text">Quer previsões para o seu rio, um piloto com a câmera ou trabalhar em conjunto? Vamos conversar.</p>
+    <p data-i18n="ct_text">Quer previsões para o seu rio, um piloto com as câmeras ou trabalhar em conjunto? Vamos conversar.</p>
     <div class="cta">
       <a class="btn btn-light" href="mailto:mail.pedrozamboni@gmail.com">mail.pedrozamboni@gmail.com</a>
       <a class="btn btn-ghost" href="https://www.linkedin.com/company/onsightai/" target="_blank" rel="noopener" data-i18n="ct_linkedin">Siga-nos no LinkedIn</a>

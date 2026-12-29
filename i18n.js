@@ -2,44 +2,56 @@
 // The choice comes from ?lang=pt|en, then the saved preference, then Portuguese.
 (function () {
   const EN = {
-    nav_platform: "Platform", nav_forecasts: "Forecasts", nav_camera: "Camera gauge", nav_contact: "Contact",
-    hero_eyebrow: "Version 1 · now in development",
-    hero_title: "From any river outlet to <span>forecasts you can act on</span>",
-    hero_text: "Pick a point on a river. Streamflow delineates the catchment, assembles its rainfall, temperature and evaporation history, and runs AI forecasts for the days, months and decades ahead.",
+    nav_platform: "Platform", nav_forecasts: "Forecasts", nav_camera: "Cameras", nav_about: "About", nav_contact: "Contact",
+    hero_eyebrow: "The first AI dedicated to Brazil's rivers",
+    hero_title: "We measure and forecast <span>Brazil's rivers</span>",
+    hero_text: "Pick any point on a river. Onsight AI delineates the catchment, assembles its rainfall, temperature and evaporation history, and runs AI streamflow forecasts for tomorrow, the week, the season and the year, even where there is no gauging station.",
     cta_contact: "Get in touch", cta_demo: "Watch the demo",
-    hero_caption: "Product walkthrough: sign in, explore gauges, delineate a new site and run the demo forecasts.",
-    stat1: "benchmark gauges with published catchments",
-    stat2: "forecast horizons, from 7 days to 2100",
+    hero_caption: "Version 1 walkthrough: sign in, explore gauges, delineate a new site and run the demo forecasts.",
+    stat1_b: "1,025", stat1: "benchmark catchments in Brazil, with published boundaries",
+    stat2: "forecast horizons, from 1 day to 1 year",
     stat3_b: "1 click", stat3: "to delineate a new catchment from any outlet",
-    stat4_b: "Daily", stat4: "data updates, with hourly support on the way",
+    stat4_b: "Probabilities", stat4: "every forecast shows the chance of a flood or a drought",
     plat_eyebrow: "The platform", plat_title: "Everything about a river, in one place",
     f1_title: "Explore benchmark catchments",
     f1_text: "Browse more than a thousand gauged river basins from the CAMELS-BR and CABra benchmark datasets. Each one opens with its boundary, its climate and streamflow series, and its catchment attributes, ready to compare with our own data archive.",
     f1_alt: "Map of benchmark gauges with the gauge list",
     f2_title: "Delineate any outlet",
-    f2_text: "Click the map or type coordinates. Streamflow traces the catchment upstream on global hydrography, snaps to the river network and extracts precipitation, temperature and evapotranspiration averaged over the basin, kept up to date every day.",
+    f2_text: "Click the map or type coordinates. The platform traces the catchment upstream on global hydrography, snaps to the river network and extracts precipitation, temperature and evapotranspiration averaged over the basin, kept up to date every day.",
     f2_alt: "A newly delineated catchment with its climate series",
-    fc_eyebrow: "Forecasts", fc_title: "AI streamflow forecasts with honest uncertainty",
-    fc_text: "Our LSTM models are trained across hundreds of catchments, so they can forecast rivers that have never been gauged. Every forecast comes with its uncertainty band.",
-    h1_b: "7 days", h1: "Short-range daily flows with 90 % and 95 % bands",
-    h2_b: "3 months", h2: "Sub-seasonal daily outlook",
-    h3_b: "6 months", h3: "Seasonal monthly means against climatology",
-    h4_b: "To 2100", h4: "Climate projections as annual means and long-term trends",
+    fc_title: "AI streamflow forecasts with honest uncertainty",
+    fc_text: "Our AI is trained across hundreds of Brazilian catchments, so it can forecast rivers that have never been gauged. Every forecast comes with its uncertainty band and the probability of passing flood or drought levels.",
+    h1_t: "1 day", h1: "Flood warning and operations for today and tomorrow",
+    h2_t: "7 days", h2: "Weekly planning, reservoirs and logistics",
+    h3_t: "90 days", h3: "The coming rainy or dry season",
+    h4_t: "180 to 365 days", h4: "Annual planning, contracts and water risk, with daily output",
+    e1_b: "Neural AI", e1: "The most skilful probabilistic forecast",
+    e2_b: "AI + physics", e2: "A hybrid model that shows soil moisture and storages",
+    e3_b: "Water balance", e3: "AI that conserves mass: water in = water out + storage",
+    e4_b: "River network", e4: "Links catchments along the drainage network",
     s1: "Short-range forecast", s1_alt: "7-day forecast with uncertainty bands",
-    s2: "Climate projection", s2_alt: "Streamflow projection to 2100",
-    fc_note: "The forecasts shown are illustrative outputs from demonstration models. Our team is integrating the trained LSTM models into the platform now.",
-    cam_eyebrow: "Coming soon", cam_title: "Stereo-camera river gauge",
-    cam_text: "We are building a stereo camera that measures river level and discharge from images, without sensors in the water. Its readings and photos will appear next to each catchment in the platform, giving the forecasts live observations to learn from.",
-    cam_card: "Level · Discharge · Images",
+    s2: "Climate scenario to 2100", s2_alt: "Streamflow projection to 2100",
+    addons: "Also available: <b>Flow API</b> (API and FEWS integration), <b>Flow Custom</b> (the AI tuned to your gauges and reservoirs) and <b>Flow History</b> (historical simulation, return periods, flood and drought indices).",
+    fc_note: "The forecasts shown are illustrative outputs from demonstration models. Our team is finishing the integration of the trained AI models into the platform.",
+    cam_title: "Cameras that measure the river",
+    cam_text: "Computer vision and photogrammetry turn images into water level and discharge, without sensors in the water. Readings and photos appear next to each catchment in the platform and give the forecasts live observations.",
+    g1_w: "One camera · water level", g1: "The entry option, to monitor many sites at low cost.",
+    g2_tag: "In validation", g2_w: "Stereo camera · level and discharge", g2: "Our differentiator: it also measures discharge from the images, in 3D.",
+    g3_w: "Camera + LiDAR · level and discharge", g3: "Laser accuracy for fog, night and sites without a staff gauge.",
     rm_eyebrow: "Roadmap", rm_title: "What comes next",
-    rm1_b: "Trained LSTM models", rm1: "Replacing the demo models with our trained forecasting models.",
-    rm2_b: "Camera gauge integration", rm2: "Live river level and discharge from the stereo camera.",
-    rm3_b: "Germany, hourly and daily", rm3: "Extending coverage beyond South America, with hourly data.",
+    rm1_b: "Trained AI models", rm1: "Replacing the demo models with the first generation of our AI models.",
+    rm2_b: "Integrated cameras", rm2: "Live level and discharge from Onsight Gauge cameras, right in the platform.",
+    rm3_b: "Alerts and API", rm3: "Alerts with user-set probabilities, an API and integration with warning systems.",
+    ab_eyebrow: "About us", ab_title: "Cutting-edge science for Brazil's rivers",
+    ab_text: "Onsight AI grew out of research in artificial intelligence, hydrology and sensing. We combine AI models trained on Brazilian data with low-cost cameras so that any river in the country can be measured and forecast, with the uncertainty always in view.",
+    p_role: "Onsight AI · PhD in Water Resources and Sanitation",
+    p_text: "Pedro holds a PhD and has international research experience in Germany, as a research associate at TU Dresden (Technische Universität Dresden) in the Geosensor Systems group. The doctorate focused on improving hydrological monitoring with deep learning and photogrammetry, and recent publications include low-cost stereo vision for measuring river water levels.",
+    sk_head: "Specialist in", sk1: "Artificial intelligence", sk2: "AI for hydrology", sk3: "Image processing", sk4: "Photogrammetry",
+    p_link: "TU Dresden profile →",
     ct_title: "Talk to us",
-    ct_text: "Interested in forecasts for your river, a pilot with the camera gauge, or working together? We'd like to hear from you.",
+    ct_text: "Interested in forecasts for your river, a camera pilot, or working together? We'd like to hear from you.",
     ct_linkedin: "Follow us on LinkedIn",
     foot: "Benchmark data: CAMELS-BR and CABra. Map data: Esri, HERE, Garmin, © OpenStreetMap contributors.",
-    stat_count: "1,025",
   };
 
   const PT = {};
@@ -47,14 +59,11 @@
   const alts = document.querySelectorAll("[data-i18n-alt]");
   texts.forEach(el => { PT[el.dataset.i18n] = el.innerHTML; });
   alts.forEach(el => { PT[el.dataset.i18nAlt] = el.alt; });
-  const count = document.querySelector(".stats b");
-  PT.stat_count = count.textContent;
 
   function apply(lang) {
     const d = lang === "en" ? EN : PT;
     texts.forEach(el => { const v = d[el.dataset.i18n]; if (v != null) el.innerHTML = v; });
     alts.forEach(el => { const v = d[el.dataset.i18nAlt]; if (v != null) el.alt = v; });
-    count.textContent = d.stat_count;
     document.documentElement.lang = lang === "en" ? "en" : "pt-BR";
     document.querySelectorAll(".lang button").forEach(b =>
       b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
@@ -67,6 +76,5 @@
   const q = new URLSearchParams(location.search).get("lang");
   let saved = null;
   try { saved = localStorage.getItem("lang"); } catch (e) {}
-  const lang = q === "en" || q === "pt" ? q : saved === "en" ? "en" : "pt";
-  apply(lang);
+  apply(q === "en" || q === "pt" ? q : saved === "en" ? "en" : "pt");
 })();
