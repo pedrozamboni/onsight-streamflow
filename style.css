@@ -243,3 +243,10 @@ a.p-link { background: linear-gradient(90deg, var(--blue), var(--indigo)); color
 .report.featured .r-years, .report.featured p { color: #fff; }
 .report.featured p { opacity: .92; }
 @media (max-width: 900px) { .reports { grid-template-columns: 1fr; } }
+
+/* status labels */
+.block-head .status { display: table; margin: -6px auto 14px; }
+.status { display: inline-block; font-size: 12px; font-weight: 600; letter-spacing: .05em; text-transform: uppercase; padding: 4px 12px;
+  border-radius: 999px; background: #fff4e0; color: #8a5300; border: 1px solid #f3d7a6; }
+.status.sm { font-size: 11px; padding: 2px 9px; margin-left: 10px; vertical-align: 1px; }
+.status.light { background: rgba(255,255,255,.18); color: #fff; border-color: rgba(255,255,255,.45); }

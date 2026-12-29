@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Onsight AI · Streamflow</title>
+<title>Onsight AI · Medimos e prevemos os rios do Brasil</title>
 <meta name="description" content="Onsight AI: a primeira IA para rios do Brasil. Previsões de vazão com IA para qualquer ponto de um rio e câmeras que medem nível e vazão.">
 <meta property="og:title" content="Onsight AI · Medimos e prevemos os rios do Brasil">
 <meta property="og:description" content="A primeira IA para rios do Brasil: previsões de vazão para qualquer ponto de um rio e câmeras que medem nível e vazão.">
@@ -23,7 +23,7 @@
 <body>
 
 <header class="nav">
-  <a class="brand" href="#top"><span class="mark logo-mask" aria-hidden="true"></span><span class="word">Onsight AI</span><span class="prod">Streamflow</span></a>
+  <a class="brand" href="#top"><span class="mark logo-mask" aria-hidden="true"></span><span class="word">Onsight AI</span></a>
   <nav>
     <a href="#forecasts" data-i18n="nav_forecasts">Previsões</a>
     <a href="#camera" data-i18n="nav_camera">Câmeras</a>
@@ -54,7 +54,7 @@
       <video controls playsinline preload="none" poster="assets/map.jpg">
         <source src="assets/demo.mp4" type="video/mp4">
       </video>
-      <figcaption data-i18n="hero_caption">Demonstração da versão 1: login, exploração das estações, delimitação de um novo ponto e execução das previsões de demonstração.</figcaption>
+      <figcaption data-i18n="hero_caption">Demonstração da versão 1: login, exploração das estações e delimitação de uma nova bacia a partir de um ponto do rio.</figcaption>
     </figure>
   </div>
   <svg class="waves" viewBox="0 0 800 200" preserveAspectRatio="none" aria-hidden="true">
@@ -96,6 +96,7 @@
 <section class="block alt" id="forecasts">
   <div class="block-head">
     <span class="eyebrow dark">Onsight Flow</span>
+    <span class="status" data-i18n="st_flow">Em fase final de testes</span>
     <h2 data-i18n="fc_title">Previsões de vazão com IA e incerteza transparente</h2>
     <p data-i18n="fc_text">Nossa IA é treinada em centenas de bacias brasileiras, por isso consegue prever rios que nunca foram monitorados. Cada previsão vem com sua faixa de incerteza e com a probabilidade de ultrapassar níveis de cheia ou de seca.</p>
   </div>
@@ -122,17 +123,17 @@
   </div>
   <div class="reports">
     <div class="report">
-      <span class="r-years">1980 → hoje</span>
+      <span class="r-years">1980 → hoje</span><span class="status sm" data-i18n="st_soon">Em breve</span>
       <h3 data-i18n="r1_t">Reconstrução histórica</h3>
       <p data-i18n="r1">Séries diárias de vazão para qualquer rio, com faixa de incerteza, preenchendo lacunas e locais sem medição.</p>
     </div>
     <div class="report">
-      <span class="r-years" data-i18n="r2_y">até 2100</span>
+      <span class="r-years" data-i18n="r2_y">até 2100</span><span class="status sm" data-i18n="st_soon2">Em breve</span>
       <h3 data-i18n="r2_t">Cenários climáticos</h3>
       <p data-i18n="r2">Como a vazão pode mudar nas próximas décadas, com médias anuais, tendências e faixas de incerteza.</p>
     </div>
     <div class="report featured">
-      <span class="r-years" data-i18n="r3_y">qualquer ponto</span>
+      <span class="r-years" data-i18n="r3_y">qualquer ponto</span><span class="status sm light" data-i18n="st_soon3">Em breve</span>
       <h3 data-i18n="r3_t">Relatórios hidrológicos</h3>
       <p data-i18n="r3">Curva de permanência, vazões de referência (Q90, Q95, Q7,10), cheias por tempo de retorno, secas e balanço hídrico, prontos para outorgas, projetos e estudos.</p>
     </div>
