@@ -2,7 +2,7 @@
 // The choice comes from ?lang=pt|en, then the saved preference, then Portuguese.
 (function () {
   const EN = {
-    nav_forecasts: "Forecasts", nav_camera: "Cameras", nav_reports: "Reports", nav_cases: "Cases", nav_papers: "Papers", nav_about: "About", nav_contact: "Contact",
+    nav_forecasts: "Operational forecasting", nav_camera: "Cameras", nav_reports: "Reports", nav_cases: "Cases", nav_papers: "Papers", nav_about: "About", nav_contact: "Contact",
     hero_eyebrow: "We are Brazil's first AI for rivers",
     hero_title: "We measure and forecast <span>Brazil's rivers</span>",
     hero_text: "Pick any point on a river. Onsight AI delineates the catchment, assembles its rainfall, temperature and evaporation history, and runs AI streamflow forecasts for tomorrow, the week, the season and the year, even where there is no gauging station. It also reconstructs past streamflow, projects scenarios to 2100 and produces hydrology reports for any point in Brazil.",

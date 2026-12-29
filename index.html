@@ -17,18 +17,18 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=202612291839">
-<script src="i18n.js?v=202612291839" defer></script>
+<link rel="stylesheet" href="style.css?v=20261229184254">
+<script src="i18n.js?v=20261229184254" defer></script>
 </head>
 <body>
 
 <header class="nav">
   <a class="brand" href="#top"><span class="mark logo-mask" aria-hidden="true"></span><span class="word">Onsight AI</span></a>
   <nav>
-    <a href="#forecasts" data-i18n="nav_forecasts">Previsões</a>
-    <a href="#camera" data-i18n="nav_camera">Câmeras</a>
+    <a href="#forecasts" data-i18n="nav_forecasts">Previsão operacional</a>
     <a href="#reports" data-i18n="nav_reports">Relatórios</a>
     <a href="#iara">Iara</a>
+    <a href="#camera" data-i18n="nav_camera">Câmeras</a>
     <a href="#cases" data-i18n="nav_cases">Casos</a>
     <a href="#papers" data-i18n="nav_papers">Artigos</a>
     <a href="#about" data-i18n="nav_about">Sobre</a>
@@ -201,6 +201,35 @@
   </div>
 </section>
 
+<section class="block" id="camera">
+  <div class="block-head">
+    <span class="eyebrow dark">Onsight Gauge</span>
+    <h2 data-i18n="cam_title">Câmeras que medem o rio</h2>
+    <p data-i18n="cam_text">Visão computacional e fotogrametria transformam imagens em nível e vazão, sem sensores dentro da água. As leituras e as fotos aparecem ao lado de cada bacia na plataforma e trazem observações em tempo real para as previsões.</p>
+  </div>
+  <div class="gauges">
+    <div class="gauge">
+      <div class="g-icon mono" aria-hidden="true"><i></i></div>
+      <h3>Gauge Mono</h3>
+      <p class="g-what" data-i18n="g1_w">Uma câmera · nível da água</p>
+      <p data-i18n="g1">A opção de entrada, para monitorar muitos pontos com baixo custo.</p>
+    </div>
+    <div class="gauge featured">
+      <span class="tag" data-i18n="g2_tag">Em validação</span>
+      <div class="g-icon stereo" aria-hidden="true"><i></i><i></i></div>
+      <h3>Gauge Stereo</h3>
+      <p class="g-what" data-i18n="g2_w">Câmera estéreo · nível e vazão</p>
+      <p data-i18n="g2">Nosso diferencial: mede também a vazão a partir das imagens, em 3D.</p>
+    </div>
+    <div class="gauge">
+      <div class="g-icon depth" aria-hidden="true"><i></i></div>
+      <h3>Gauge Depth</h3>
+      <p class="g-what" data-i18n="g3_w">Câmera + LiDAR · nível e vazão</p>
+      <p data-i18n="g3">Precisão a laser para neblina, noite e locais sem régua linimétrica.</p>
+    </div>
+  </div>
+</section>
+
 <section class="block case" id="cases">
   <div class="block-head">
     <span class="eyebrow dark" data-i18n="cs_eyebrow">Casos · Cheia do Rio Grande do Sul, 2024</span>
@@ -233,35 +262,6 @@
       <div><b data-i18n="c21_b">13 de 15</b><span data-i18n="c21">estações com o pico observado dentro da faixa de 90 %</span></div>
       <div><b data-i18n="c22_b">48 % × 14 %</b><span data-i18n="c22">chance de cheia de 10 anos onde ela aconteceu, contra onde não aconteceu</span></div>
       <div><b data-i18n="c23_b">7 estações</b><span data-i18n="c23">falharam durante a cheia; ali a IA deu a única estimativa</span></div>
-    </div>
-  </div>
-</section>
-
-<section class="block" id="camera">
-  <div class="block-head">
-    <span class="eyebrow dark">Onsight Gauge</span>
-    <h2 data-i18n="cam_title">Câmeras que medem o rio</h2>
-    <p data-i18n="cam_text">Visão computacional e fotogrametria transformam imagens em nível e vazão, sem sensores dentro da água. As leituras e as fotos aparecem ao lado de cada bacia na plataforma e trazem observações em tempo real para as previsões.</p>
-  </div>
-  <div class="gauges">
-    <div class="gauge">
-      <div class="g-icon mono" aria-hidden="true"><i></i></div>
-      <h3>Gauge Mono</h3>
-      <p class="g-what" data-i18n="g1_w">Uma câmera · nível da água</p>
-      <p data-i18n="g1">A opção de entrada, para monitorar muitos pontos com baixo custo.</p>
-    </div>
-    <div class="gauge featured">
-      <span class="tag" data-i18n="g2_tag">Em validação</span>
-      <div class="g-icon stereo" aria-hidden="true"><i></i><i></i></div>
-      <h3>Gauge Stereo</h3>
-      <p class="g-what" data-i18n="g2_w">Câmera estéreo · nível e vazão</p>
-      <p data-i18n="g2">Nosso diferencial: mede também a vazão a partir das imagens, em 3D.</p>
-    </div>
-    <div class="gauge">
-      <div class="g-icon depth" aria-hidden="true"><i></i></div>
-      <h3>Gauge Depth</h3>
-      <p class="g-what" data-i18n="g3_w">Câmera + LiDAR · nível e vazão</p>
-      <p data-i18n="g3">Precisão a laser para neblina, noite e locais sem régua linimétrica.</p>
     </div>
   </div>
 </section>
