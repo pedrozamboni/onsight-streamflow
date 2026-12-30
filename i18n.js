@@ -30,7 +30,7 @@
     fm_name: "Name", fm_email: "E-mail", fm_org: "Organisation", fm_subject: "Subject", fm_msg: "Message",
     fm_s0: "Choose a subject", fm_s1: "Operational streamflow forecasting", fm_s2: "Hydrology report / flow regulation",
     fm_s3: "Onsight Gauge cameras", fm_s4: "Iara and alerts", fm_s5: "Partnership or research", fm_s6: "Other",
-    fm_send: "Send message", fm_hint: "The button opens your e-mail app with the message filled in.",
+    fm_send: "Send message", fm_hint: "The button opens your e-mail app with the message filled in. See how we handle your data in our <a href=\"privacidade.html\">privacy policy</a>.", pv_link: "Privacy policy",
     fm_or: "Or write directly to",
     hv_title: "Imagery and point clouds with AI",
     hv_text: "The same AI and photogrammetry behind our cameras, applied to the land: land-cover maps, every tree in the city and 3D urban models for flood simulation.",
