@@ -17,9 +17,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="style.css?v=20261230160000">
-<script src="i18n.js?v=20261230160000" defer></script>
-<script src="contact.js?v=20261230160000" defer></script>
+<link rel="stylesheet" href="style.css?v=20261230170000">
+<script src="i18n.js?v=20261230170000" defer></script>
+<script src="contact.js?v=20261230170000" defer></script>
 </head>
 <body>
 
@@ -30,6 +30,7 @@
     <a href="#reports" data-i18n="nav_reports">Relatórios</a>
     <a href="#iara">Iara</a>
     <a href="#camera" data-i18n="nav_camera">Câmeras</a>
+    <a href="vista.html">Vista</a>
     <a href="#sectors" data-i18n="nav_sectors">Setores</a>
     <a href="#cases" data-i18n="nav_cases">Casos</a>
     <a href="#papers" data-i18n="nav_papers">Artigos</a>
@@ -251,6 +252,20 @@
   </div>
 </section>
 
+<section class="block alt" id="vista">
+  <div class="block-head">
+    <span class="eyebrow dark">Onsight Vista</span>
+    <h2 data-i18n="hv_title">Imagens e nuvens de pontos com IA</h2>
+    <p data-i18n="hv_text">A mesma IA e fotogrametria das nossas câmeras, aplicadas ao território: mapas de cobertura da terra, cada árvore da cidade e modelos 3D urbanos para simular cheias.</p>
+  </div>
+  <div class="vista-teaser">
+    <a href="vista.html#cover"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg></span><h3>Vista Cover</h3><p data-i18n="hv1">Uso e cobertura da terra com IA, a partir de satélite, avião ou drone.</p></a>
+    <a href="vista.html#trees"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-6"/><path d="M12 16a6 6 0 0 0 6-6c0-3.5-3-7-6-8-3 1-6 4.5-6 8a6 6 0 0 0 6 6z"/></svg></span><h3>Vista Trees</h3><p data-i18n="hv2">Detecção individual de árvores urbanas: inventário georreferenciado da arborização.</p></a>
+    <a href="vista.html#v3d"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.7l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.7l7 4a2 2 0 0 0 2 0l7-4a2 2 0 0 0 1-1.7z"/><path d="M3.3 7L12 12l8.7-5"/><path d="M12 22V12"/></svg></span><h3>Vista 3D</h3><p data-i18n="hv3">Nuvens de pontos urbanas para modelagem de cheias, com MDT e MDS de alta resolução.</p></a>
+  </div>
+  <p class="vista-more"><a class="btn" href="vista.html" data-i18n="hv_btn">Conheça o Onsight Vista →</a></p>
+</section>
+
 <section class="block alt" id="sectors">
   <div class="block-head">
     <span class="eyebrow dark" data-i18n="sc_eyebrow">Setores</span>
@@ -386,6 +401,7 @@
             <option value="relatorio" data-i18n="fm_s2">Relatório hidrológico / regularização de vazões</option>
             <option value="camera" data-i18n="fm_s3">Câmeras Onsight Gauge</option>
             <option value="iara" data-i18n="fm_s4">Iara e alertas</option>
+            <option value="vista" data-i18n="fm_s7">Imagens e nuvens de pontos (Onsight Vista)</option>
             <option value="parceria" data-i18n="fm_s5">Parceria ou pesquisa</option>
             <option value="outro" data-i18n="fm_s6">Outro assunto</option>
           </select>

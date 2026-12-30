@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Onsight Vista · Imagens e nuvens de pontos com IA · Onsight AI</title>
+<meta name="description" content="Onsight Vista: mapeamento de uso e cobertura da terra com IA, detecção de árvores urbanas individuais e nuvens de pontos urbanas para modelagem de cheias.">
+<meta property="og:title" content="Onsight Vista · Imagens e nuvens de pontos com IA">
+<meta property="og:description" content="Cobertura da terra com IA, árvores urbanas individuais e nuvens de pontos para modelagem de cheias.">
+<meta property="og:image" content="https://pedrozamboni.github.io/onsight-streamflow/assets/map.jpg">
+<meta property="og:url" content="https://pedrozamboni.github.io/onsight-streamflow/vista.html">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=20261230170000">
+<script src="i18n.js?v=20261230170000" defer></script>
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="./"><span class="mark logo-mask" aria-hidden="true"></span><span class="word">Onsight AI</span></a>
+  <nav>
+    <a href="#cover">Vista Cover</a>
+    <a href="#trees">Vista Trees</a>
+    <a href="#v3d">Vista 3D</a>
+    <a href="./" data-i18n="tl_back">← Voltar ao site</a>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn btn-sm" href="./?assunto=vista#contact" data-i18n="nav_contact">Contato</a>
+  </nav>
+</header>
+
+<section class="hero vista-hero" id="top">
+  <div class="hero-inner vista-inner">
+    <span class="badge">Onsight Vista</span>
+    <h1 data-i18n="vs_title">A cidade e o território, <span>vistos pela IA</span></h1>
+    <p data-i18n="vs_text">Transformamos imagens de satélite, drone e aerolevantamento e nuvens de pontos LiDAR em mapas prontos para decisão: cobertura da terra, cada árvore da cidade e modelos 3D urbanos para simular cheias.</p>
+    <div class="cta">
+      <a class="btn btn-light" href="./?assunto=vista#contact" data-i18n="vs_cta">Fale conosco</a>
+      <a class="btn btn-ghost" href="#cover" data-i18n="vs_cta2">Conheça as soluções</a>
+    </div>
+    <div class="vista-pills">
+      <span data-i18n="vs_p1">Imagens</span><span data-i18n="vs_p2">Nuvens de pontos</span><span data-i18n="vs_p3">Fotogrametria</span><span data-i18n="vs_p4">Deep learning</span>
+    </div>
+  </div>
+</section>
+
+<section class="block" id="cover">
+  <div class="vista-row">
+    <div class="vista-copy">
+      <span class="eyebrow dark" data-i18n="vc_eyebrow">Imagens · Vista Cover</span>
+      <h2 data-i18n="vc_title">Uso e cobertura da terra com IA</h2>
+      <p data-i18n="vc_text">Redes neurais classificam imagens de satélite, aéreas e de drone em classes de cobertura: vegetação, água, solo exposto, agricultura, áreas urbanas e impermeáveis. Mapas atualizáveis, na resolução que o seu projeto precisa.</p>
+      <ul class="vista-list">
+        <li data-i18n="vc1">Mapas de cobertura e mudanças ao longo do tempo</li>
+        <li data-i18n="vc2">Áreas impermeáveis e coeficientes de escoamento para drenagem</li>
+        <li data-i18n="vc3">Entradas de cobertura para modelos hidrológicos e de cheia</li>
+        <li data-i18n="vc4">Apoio a licenciamento, APPs e monitoramento ambiental</li>
+      </ul>
+    </div>
+    <figure class="vista-media" data-slot="assets/vista/cover.jpg">
+      <div class="vista-ph"><span data-i18n="vs_ph">Imagem em breve</span></div>
+    </figure>
+  </div>
+</section>
+
+<section class="block alt" id="trees">
+  <div class="vista-row reverse">
+    <div class="vista-copy">
+      <span class="eyebrow dark" data-i18n="vt_eyebrow">Imagens · Vista Trees</span>
+      <h2 data-i18n="vt_title">Cada árvore da cidade, detectada individualmente</h2>
+      <p data-i18n="vt_text">Detecção e delimitação de árvores urbanas uma a uma, a partir de imagens aéreas e de drone. Um inventário georreferenciado da arborização para planejar, manter e medir os benefícios das árvores.</p>
+      <ul class="vista-list">
+        <li data-i18n="vt1">Localização e copa de cada árvore</li>
+        <li data-i18n="vt2">Cobertura arbórea por bairro, rua ou lote</li>
+        <li data-i18n="vt3">Planejamento de plantio, poda e ilhas de calor</li>
+        <li data-i18n="vt4">Monitoramento da arborização ao longo dos anos</li>
+      </ul>
+    </div>
+    <figure class="vista-media" data-slot="assets/vista/trees.jpg">
+      <div class="vista-ph"><span data-i18n="vs_ph2">Imagem em breve</span></div>
+    </figure>
+  </div>
+</section>
+
+<section class="block" id="v3d">
+  <div class="vista-row">
+    <div class="vista-copy">
+      <span class="eyebrow dark" data-i18n="v3_eyebrow">Nuvens de pontos · Vista 3D</span>
+      <h2 data-i18n="v3_title">Nuvens de pontos urbanas para modelagem de cheias</h2>
+      <p data-i18n="v3_text">Processamos nuvens de pontos de LiDAR e fotogrametria da cidade: classificamos terreno, edificações, vegetação e estruturas, e geramos modelos de terreno e de superfície prontos para simular por onde a água vai passar.</p>
+      <ul class="vista-list">
+        <li data-i18n="v31">Classificação da nuvem de pontos com IA</li>
+        <li data-i18n="v32">MDT e MDS urbanos de alta resolução, com edificações</li>
+        <li data-i18n="v33">Malhas para modelos 2D de inundação e drenagem</li>
+        <li data-i18n="v34">Integração com as previsões do Onsight Flow</li>
+      </ul>
+    </div>
+    <figure class="vista-media" data-slot="assets/vista/pointcloud.jpg">
+      <div class="vista-ph"><span data-i18n="vs_ph3">Imagem em breve</span></div>
+    </figure>
+  </div>
+</section>
+
+<section class="block alt" id="who">
+  <div class="block-head">
+    <span class="eyebrow dark" data-i18n="vw_eyebrow">Para quem</span>
+    <h2 data-i18n="vw_title">Quem usa o Onsight Vista</h2>
+  </div>
+  <div class="vista-who">
+    <div><b data-i18n="vw1_b">Prefeituras</b><span data-i18n="vw1">Arborização, drenagem, plano diretor e áreas de risco.</span></div>
+    <div><b data-i18n="vw2_b">Defesa Civil</b><span data-i18n="vw2">Mapas de inundação e preparação para cheias.</span></div>
+    <div><b data-i18n="vw3_b">Saneamento e drenagem</b><span data-i18n="vw3">Áreas impermeáveis, escoamento e projetos de macrodrenagem.</span></div>
+    <div><b data-i18n="vw4_b">Consultorias e engenharia</b><span data-i18n="vw4">Bases para estudos ambientais, hidrológicos e de licenciamento.</span></div>
+  </div>
+</section>
+
+<section class="contact" id="contact">
+  <div class="contact-inner">
+    <span class="mark-lg logo-mask" aria-hidden="true"></span>
+    <h2 data-i18n="vx_title">Vamos mapear a sua área?</h2>
+    <p data-i18n="vx_text">Conte o seu projeto: área, tipo de dado e o resultado que você precisa.</p>
+    <div class="cta">
+      <a class="btn btn-light" href="./?assunto=vista#contact" data-i18n="vx_btn">Fale conosco</a>
+      <a class="btn btn-ghost" href="https://www.linkedin.com/company/onsightai/" target="_blank" rel="noopener" data-i18n="ct_linkedin">Siga-nos no LinkedIn</a>
+    </div>
+  </div>
+</section>
+
+<footer class="foot">
+  <span>© 2026 Onsight AI</span>
+  <span><a href="./" data-i18n="tl_back2">Onsight AI · página inicial</a></span>
+</footer>
+
+</body>
+</html>
