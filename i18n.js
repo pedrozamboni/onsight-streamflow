@@ -2,7 +2,17 @@
 // The choice comes from ?lang=pt|en, then the saved preference, then Portuguese.
 (function () {
   const EN = {
-    nav_forecasts: "Operational forecasting", nav_camera: "Cameras", nav_reports: "Reports", nav_cases: "Cases", nav_papers: "Papers", nav_about: "About", nav_contact: "Contact",
+    nav_forecasts: "Operational forecasting", nav_camera: "Cameras", nav_reports: "Reports", nav_sectors: "Sectors", nav_cases: "Cases", nav_papers: "Papers", nav_about: "About", nav_contact: "Contact",
+    sc_eyebrow: "Sectors", sc_title: "Who uses our technology",
+    sc_text: "Forecasts, historical series, scenarios and cameras for anyone who depends on a river's water, from planning to daily operations.",
+    s1_t: "Energy and reservoirs", s1: "Inflow forecasts for hydropower and small hydro plants, reservoir operation and flow regulation studies.",
+    s2_t: "Water supply and sanitation", s2: "Water security at intakes, drought alerts and source-water planning.",
+    s3_t: "Agribusiness and irrigation", s3: "Water availability through the season, abstraction permits and irrigation planning.",
+    s4_t: "Civil defence and municipalities", s4: "Flood alerts days in advance and support for responding to extreme events.",
+    s5_t: "Consultancies and engineering", s5: "Streamflow series and hydrology reports for water permits, flow regulation, licensing and design.",
+    s6_t: "Mining and industry", s6: "Dam and intake management, water balance and flood risk for operations.",
+    s7_t: "Insurance and finance", s7: "Flood and drought risk, climate scenarios to 2100 and data for ESG and rural credit.",
+    s8_t: "Water agencies and basin committees", s8: "Water availability on reaches without gauges, support for permits and basin plans.",
     hero_eyebrow: "We are Brazil's first AI for rivers",
     hero_title: "We measure and forecast <span>Brazil's rivers</span>",
     hero_text: "Pick any point on a river. Onsight AI delineates the catchment, assembles its rainfall, temperature and evaporation history, and runs AI streamflow forecasts for tomorrow, the week, the season and the year, even where there is no gauging station. It also reconstructs past streamflow, projects scenarios to 2100 and produces hydrology reports for any point in Brazil.",
@@ -62,7 +72,7 @@
     rp_text: "Our AI reconstructs daily streamflow at any point on a river, even where there has never been a gauge, from 1980 to today, and projects climate scenarios to 2100. From this we produce complete hydrology reports for any point in Brazil.",
     r1_t: "Historical reconstruction", r1: "Daily streamflow series for any river, with an uncertainty band, filling gaps and ungauged sites.",
     r2_y: "to 2100", r2_t: "Climate scenarios", r2: "How streamflow may change over the coming decades, with annual means, trends and uncertainty ranges.",
-    r3_y: "any point", r3_t: "Hydrology reports", r3: "Flow duration curve, reference flows (Q90, Q95, Q7,10), floods by return period, droughts and water balance, ready for water permits, projects and studies.",
+    r3_y: "any point", r3_t: "Hydrology reports", r3: "Flow duration curve, reference flows (Q90, Q95, Q7,10), floods by return period, droughts and water balance, ready for water permits, flow regulation studies, projects and licensing.",
     cs_eyebrow: "Cases · Rio Grande do Sul floods, 2024",
     cs_title: "What if our AI had been running before the flood?",
     cs_text: "We rebuilt, day by day, what the Onsight AI would have forecast for six catchments in Rio Grande do Sul in April and May 2024, using each day only the information that existed at that moment: CPC measured rain, ANA telemetric rain gauges and the weather forecast for the next 10 days.",

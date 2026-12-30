@@ -322,3 +322,14 @@ a.p-link { background: linear-gradient(90deg, var(--blue), var(--indigo)); color
   .tiers div:nth-child(n+3) { border-top: 1px solid rgba(255,255,255,.22); }
 }
 @media (max-width: 520px) { .steps, .tiers, .models .engines { grid-template-columns: 1fr; } .tiers div { border-left: 0; border-top: 1px solid rgba(255,255,255,.22); } }
+
+/* Sectors */
+.sectors { display: grid; grid-template-columns: repeat(4, minmax(0,1fr)); gap: 18px; }
+.sector { background: #fff; border: 1px solid var(--line); border-radius: 14px; padding: 24px; transition: transform .2s, box-shadow .2s; }
+.sector:hover { transform: translateY(-3px); box-shadow: 0 14px 36px rgba(15,27,51,.08); }
+.sector .ic { width: 42px; height: 42px; border-radius: 12px; display: grid; place-items: center; background: var(--grad); color: #fff; margin-bottom: 14px; }
+.sector .ic svg { width: 22px; height: 22px; }
+.sector h3 { font-size: 18px; font-weight: 600; margin: 0 0 6px; }
+.sector p { margin: 0; color: var(--ink-2); font-size: 14.5px; }
+@media (max-width: 1000px) { .sectors { grid-template-columns: repeat(2, minmax(0,1fr)); } }
+@media (max-width: 560px) { .sectors { grid-template-columns: 1fr; } }
