@@ -13,6 +13,25 @@
     s6_t: "Mining and industry", s6: "Dam and intake management, water balance and flood risk for operations.",
     s7_t: "Insurance and finance", s7: "Flood and drought risk, climate scenarios to 2100 and data for ESG and rural credit.",
     s8_t: "Water agencies and basin committees", s8: "Water availability on reaches without gauges, support for permits and basin plans.",
+    nav_free: "Free lookup",
+    fr_eyebrow: "Free · available now", fr_title: "Look up the reference flows of 897 stations in Brazil",
+    fr_text: "Pick a gauging station on the map and get, at no cost, the mean flow, Q90, Q95, Q7,10, the flow duration curve and the mean monthly flows, computed from measured streamflow.",
+    fr1: "Q90, Q95 and Q7,10 ready for preliminary water-permit and availability checks", fr2: "Flow duration curve and seasonality", fr3: "CSV download for your study",
+    fr_btn: "Open the free lookup →", fr_alt: "Free lookup screen with a station map and reference flows",
+    fr_note: "Need it at a site without a station? Our AI reconstructs the flow and delivers the full report.",
+    tl_back: "← Back to the site", tl_eyebrow: "Free lookup", tl_title: "Reference flows of 897 stations in Brazil",
+    tl_text: "Click a station on the map or search by name or ANA code to see the mean flow, Q90, Q95, Q7,10 and the flow duration curve, computed from measured streamflow.",
+    tl_ph: "Search station or ANA code", tl_empty: "Pick a station on the map to see its reference flows.",
+    tl_cta_t: "Need this at a site without a station?",
+    tl_cta: "Onsight AI reconstructs daily streamflow at any river point in Brazil and delivers the full hydrology report: flow duration, Q7,10, floods by return period, flow regulation and scenarios to 2100.",
+    tl_cta_btn: "Request a report",
+    tl_notes: "How we compute: Qmean, Q50, Q90 and Q95 come from the flow duration curve of the measured daily flows. Q7,10 is the 7-day mean low flow with a 10-year return period, from a Weibull distribution fitted to the annual minima (calendar years with at least 330 measured days, minimum 10 years). Values are for information and do not replace official studies for water permits. Data: CAMELS-BR v1.2 (Chagas et al.), CC BY 4.0 licence, based on ANA records.",
+    tl_foot: "Data: CAMELS-BR v1.2 (CC BY 4.0) and ANA. Map: © OpenStreetMap contributors.",
+    fm_name: "Name", fm_email: "E-mail", fm_org: "Organisation", fm_subject: "Subject", fm_msg: "Message",
+    fm_s0: "Choose a subject", fm_s1: "Operational streamflow forecasting", fm_s2: "Hydrology report / flow regulation",
+    fm_s3: "Onsight Gauge cameras", fm_s4: "Iara and alerts", fm_s5: "Partnership or research", fm_s6: "Other",
+    fm_send: "Send message", fm_hint: "The button opens your e-mail app with the message filled in.",
+    fm_or: "Or write directly to",
     hero_eyebrow: "We are Brazil's first AI for rivers",
     hero_title: "We measure and forecast <span>Brazil's rivers</span>",
     hero_text: "Pick any point on a river. Onsight AI delineates the catchment, assembles its rainfall, temperature and evaporation history, and runs AI streamflow forecasts for tomorrow, the week, the season and the year, even where there is no gauging station. It also reconstructs past streamflow, projects scenarios to 2100 and produces hydrology reports for any point in Brazil.",
@@ -128,17 +147,21 @@
   const PT = {};
   const texts = document.querySelectorAll("[data-i18n]");
   const alts = document.querySelectorAll("[data-i18n-alt]");
+  const phs = document.querySelectorAll("[data-i18n-ph]");
   texts.forEach(el => { PT[el.dataset.i18n] = el.innerHTML; });
   alts.forEach(el => { PT[el.dataset.i18nAlt] = el.alt; });
+  phs.forEach(el => { PT[el.dataset.i18nPh] = el.placeholder; });
 
   function apply(lang) {
     const d = lang === "en" ? EN : PT;
     texts.forEach(el => { const v = d[el.dataset.i18n]; if (v != null) el.innerHTML = v; });
     alts.forEach(el => { const v = d[el.dataset.i18nAlt]; if (v != null) el.alt = v; });
+    phs.forEach(el => { const v = d[el.dataset.i18nPh]; if (v != null) el.placeholder = v; });
     document.documentElement.lang = lang === "en" ? "en" : "pt-BR";
     document.querySelectorAll(".lang button").forEach(b =>
       b.setAttribute("aria-pressed", String(b.dataset.lang === lang)));
     try { localStorage.setItem("lang", lang); } catch (e) {}
+    document.dispatchEvent(new CustomEvent("langchange", { detail: lang }));
   }
 
   document.querySelectorAll(".lang button").forEach(b =>

@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Consulta gratuita de vazões · Onsight AI</title>
+<meta name="description" content="Consulta gratuita: vazões de referência (Qmédia, Q90, Q95, Q7,10) e curva de permanência de 897 estações fluviométricas do Brasil, a partir de dados medidos e publicados.">
+<meta property="og:title" content="Consulta gratuita de vazões · Onsight AI">
+<meta property="og:description" content="Q90, Q95, Q7,10 e curva de permanência de 897 estações do Brasil, grátis.">
+<meta property="og:image" content="https://pedrozamboni.github.io/onsight-streamflow/assets/map.jpg">
+<meta property="og:url" content="https://pedrozamboni.github.io/onsight-streamflow/consulta.html">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Jost:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin="">
+<link rel="stylesheet" href="style.css?v=20261230160000">
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin="" defer></script>
+<script src="i18n.js?v=20261230160000" defer></script>
+<script src="consulta.js?v=20261230160000" defer></script>
+</head>
+<body class="tool-page">
+
+<header class="nav">
+  <a class="brand" href="./"><span class="mark logo-mask" aria-hidden="true"></span><span class="word">Onsight AI</span></a>
+  <nav>
+    <a href="./" data-i18n="tl_back">← Voltar ao site</a>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button type="button" data-lang="pt" aria-pressed="true">PT</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn btn-sm" href="./#contact" data-i18n="nav_contact">Contato</a>
+  </nav>
+</header>
+
+<main class="tool">
+  <div class="tool-head">
+    <span class="eyebrow dark" data-i18n="tl_eyebrow">Consulta gratuita</span>
+    <h1 data-i18n="tl_title">Vazões de referência de 897 estações do Brasil</h1>
+    <p data-i18n="tl_text">Clique em uma estação no mapa ou busque pelo nome ou código da ANA para ver a vazão média, Q90, Q95, Q7,10 e a curva de permanência, calculadas a partir das vazões medidas.</p>
+  </div>
+
+  <div class="tool-grid">
+    <div class="tool-map-wrap">
+      <div class="tool-search">
+        <input id="q" type="search" autocomplete="off" placeholder="Buscar estação ou código ANA" data-i18n-ph="tl_ph" aria-label="Buscar estação">
+        <ul id="hits" role="listbox" hidden></ul>
+      </div>
+      <div id="map" aria-label="Mapa das estações"></div>
+    </div>
+
+    <aside class="tool-panel" id="panel" aria-live="polite">
+      <div class="tool-empty" id="empty">
+        <div class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg></div>
+        <p data-i18n="tl_empty">Escolha uma estação no mapa para ver as vazões de referência.</p>
+      </div>
+      <div id="detail" hidden></div>
+    </aside>
+  </div>
+
+  <div class="tool-cta">
+    <div>
+      <h2 data-i18n="tl_cta_t">Precisa disso em um ponto sem estação?</h2>
+      <p data-i18n="tl_cta">A Onsight AI reconstrói a vazão diária de qualquer ponto de rio do Brasil e entrega o relatório hidrológico completo: permanência, Q7,10, cheias por tempo de retorno, regularização de vazões e cenários até 2100.</p>
+    </div>
+    <a class="btn" id="cta-btn" href="./?assunto=relatorio#contact" data-i18n="tl_cta_btn">Pedir um relatório</a>
+  </div>
+
+  <p class="tool-notes" data-i18n="tl_notes">Como calculamos: Qmédia, Q50, Q90 e Q95 vêm da curva de permanência das vazões diárias medidas. A Q7,10 é a mínima média de 7 dias com 10 anos de retorno, com distribuição de Weibull ajustada às mínimas anuais (ano civil, apenas anos com pelo menos 330 dias medidos e no mínimo 10 anos). Os valores são informativos e não substituem estudos oficiais para outorga. Dados: CAMELS-BR v1.2 (Chagas et al.), licença CC BY 4.0, a partir das séries da ANA.</p>
+</main>
+
+<footer class="foot">
+  <span>© 2026 Onsight AI</span>
+  <span data-i18n="tl_foot">Dados: CAMELS-BR v1.2 (CC BY 4.0) e ANA. Mapa: © colaboradores do OpenStreetMap.</span>
+</footer>
+
+<div class="tip" id="tip" role="tooltip" hidden></div>
+</body>
+</html>
